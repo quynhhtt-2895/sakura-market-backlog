@@ -4,7 +4,7 @@ LAB-5 · Đề: **Product A** (chợ bán buôn thủy sản) · Mã học viên
 
 ## Tổng quan
 
-- **Nguồn:** chia từ bộ thiết kế LAB-4 bản 0.1.0, nộp ngày [CHỜ ĐIỀN]. Có thay đổi so với LAB-4: tám chỗ trong spec, năm giả định thêm, ghi ở [PREMISE.md](./PREMISE.md).
+- **Nguồn:** chia từ bộ thiết kế LAB-4 bản 0.1.0 ngày 28/12/2026. Có thay đổi so với LAB-4: tám chỗ trong spec, năm giả định thêm, ghi ở [PREMISE.md](./PREMISE.md).
 - **Quy mô:** <!--=epics-->17<!--/=--> epic, <!--=leaves-->143<!--/=--> issue có điểm, <!--=swp-->681<!--/=--> SWP, <!--=hours-->2.043<!--/=--> giờ.
 - **Tiền thưởng trả đủ trong hạn (完納奨励金)** tách thành <!--=incentive-issues-->15<!--/=--> issue, mỗi biến của công thức một issue.
 - **Sprint giả lập đã chạy:** Sprint 1, 04/01/2027 – 15/01/2027. Báo cáo gửi khách có bản tiếng Việt và tiếng Nhật.
