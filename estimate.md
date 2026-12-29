@@ -14,7 +14,7 @@ Skill tự chọn năm issue đại diện: nhỏ nhất, trung vị, lớn nh�
 | Issue | Skill chấm (Scope × Complexity → SWP) | PL chốt | Lý do |
 | --- | --- | --- | --- |
 | [#60] Chốt với khách: thang hạng 目利き và mẫu phiếu in tại chợ | 1 × 0 → 1 (rất dễ) | 1 (rất dễ) | PL giữ nguyên. Căn cứ: một lượt hỏi, không có việc kỹ thuật |
-| [#34] Đăng nhập, hết phiên sau 30 phút, khoá 15 phút khi sai 5 lần | 3 × 2 → 5 (dễ) | 5 (dễ) | PL giữ nguyên. Căn cứ: Cognito làm sẵn phần đăng nhập, còn lại là một API, một màn hình và xử lý hết phiên |
+| [#34] Đăng nhập, hết phiên sau 30 phút, khoá tạm khi sai nhiều lần | 3 × 2 → 5 (dễ) | 5 (dễ) | PL giữ nguyên. Căn cứ: Cognito làm sẵn phần đăng nhập, còn lại là một API, một màn hình và xử lý hết phiên |
 | [#161] Chạy thử chuyển dữ liệu lần 1 trên staging | 5 × 3 → 10 (vừa) | 10 (vừa) | PL giữ nguyên. Căn cứ: chạy trọn quy trình và đối soát với khách, thường phải chạy lại ít nhất một lần |
 | [#22] CI/CD: test, chạy migration, phát hành, quay lui | 5 × 3 → 10 (vừa) | 10 (vừa) | PL giữ nguyên. Căn cứ: bốn phần nối nhau, và quay lui phải chạy thử được thật |
 | [#43] Chốt với khách: hạng mục xét 許可, cách gỡ tạm dừng, số người duyệt | 2 × 1 → 3 (dễ) | 3 (dễ) | PL giữ nguyên. Căn cứ: ba câu hỏi, trong đó hai hình của tài liệu khách mâu thuẫn nhau |
@@ -23,6 +23,16 @@ Skill tự chọn năm issue đại diện: nhỏ nhất, trung vị, lớn nh�
 Mức độ: rất dễ 1 – 2 SWP, dễ 3 – 5, vừa 6 – 12, khó 13 – 25, rất khó từ 26 trở lên.
 
 **Điểm cần để mắt:** hai hàm tính 完納奨励金 [#125] và [#126] chỉ 1 SWP mỗi hàm, vì LAB-4 đã có sẵn hàm mẫu và số để kiểm. Phần khó của 完納奨励金 nằm ở các issue khác: cả epic là <!--=incentive-swp-->62<!--/=--> SWP.
+
+**Sau khi LAB-4 lên bản 0.2.0**, 52 issue được sửa nội dung nhưng giữ nguyên điểm. Một AI chấm riêng so nội dung cũ với mới và thấy 49 issue không đổi mức. Ba issue còn lại:
+
+| Issue | Điểm đang dùng | AI đề xuất | Vì sao |
+| --- | --- | --- | --- |
+| [#39] Viết spec MASTER | 5 | 4 | Phần mở ngày bằng tay đã có thiết kế ở LAB-4 |
+| [#42] Ngày nghiệp vụ và mở ngày bằng tay | 5 | 6 | Thêm trường hợp hai người cùng bấm mở ngày và trường hợp thiếu lịch |
+| [#127] Ghi và sửa ngày thanh toán | 3 | 3 | Khó hơn một mức vì kỳ đã chốt vẫn sửa được, nhưng tra bảng vẫn ra 3 |
+
+Tổng không đổi. PL chưa chốt hai điểm đầu, nên kế hoạch vẫn dùng điểm cũ. Báo cáo HTML chụp lại lúc chấm, vì vậy vài tiêu đề trong đó là tiêu đề cũ.
 
 ## Cách quy ra giờ
 
@@ -93,9 +103,9 @@ Bảng này so phần lập trình, test và hạ tầng. <!--=bridge-issues-->2
 | Phần | LAB-1 (MD) | LAB-5 (MD) | Chênh | Vì sao |
 | --- | --- | --- | --- | --- |
 | [#1] Hạ tầng và CI/CD trên AWS Tokyo | 30 (FT-53 + P6 hạ tầng) | 21,5 | −8,5 | LAB-1 lấy một khoản cố định 25 MD cho cả dự án, gồm cả trông hạ tầng trong IT/ST và UAT. LAB-5 chỉ đếm phần dựng. |
-| [#2] Schema, trigger và khung test cơ sở dữ liệu | 7 (FT-46, 51) | 13 | +6 | LAB-4 đưa quy tắc vào DB (ADR-001), nên thêm migration 36 bảng, trigger và 32 test. LAB-1 chỉ tính ghi audit và kiểm trùng. |
+| [#2] Schema, trigger và khung test cơ sở dữ liệu | 7 (FT-46, 51) | 13 | +6 | LAB-4 đưa quy tắc vào DB (ADR-001), nên thêm migration 37 bảng, trigger và 36 test. LAB-1 chỉ tính ghi audit và kiểm trùng. |
 | [#3] Đăng nhập, phân quyền và khung ứng dụng | 27 (FT-01 … 04, 26, 49) | 22 | −5 | Cognito làm sẵn phần lớn đăng nhập và TOTP; phần cấu hình nằm ở E01. |
-| [#4] Master, lịch chợ và ngày nghiệp vụ | 4 (FT-48) | 8 | +4 | Thêm mở ngày bằng tay (PREMISE P5-03) và nạp danh mục, lịch từ CSV. |
+| [#4] Master, lịch chợ và ngày nghiệp vụ | 4 (FT-48) | 8 | +4 | Thêm mở ngày bằng tay (PRE4-18) và nạp danh mục, lịch từ CSV. |
 | [#5] Tư cách tham gia: 許可, 承認, 登録 | 23 (FT-05, 06, 08 … 10) | 28,5 | +5,5 | 許可 và 承認 đi hai thủ tục riêng (ADR-003). Thêm phần xuất, ẩn danh dữ liệu cá nhân (PREMISE P5-04). |
 | [#6] Tiếp nhận lô và ghi kết quả 目利き | 22 (FT-11 … 15) | 16 | −6 | Số lượng khả dụng (FT-13, 5 MD) làm trong hàm xác nhận giao dịch của E07. Có thêm in phiếu (PREMISE P5-05). |
 | [#7] Giao dịch 相対取引 (luồng chính, khoảng 90% giá trị) | 28 (FT-07, 16 … 20) | 27 | −1 | Gần bằng nhau: nhận thêm FT-13, FT-22, FT-31 nhưng bớt được nhờ một hàm xác nhận dùng chung. |
@@ -105,7 +115,7 @@ Bảng này so phần lập trình, test và hạ tầng. <!--=bridge-issues-->2
 | [#11] Ghi khi mất mạng và đồng bộ | 10 (FT-50) | 20,5 | +10,5 | LAB-1 mới tính một hàng đợi. LAB-4 thêm xử lý xung đột, đổi ca, hết phiên (ADR-007), nên có màn hình SYNC_QUEUE và bộ test mất mạng riêng. |
 | [#12] Quy chế chợ và biểu phí (業務規程) | 8 (FT-35) | 10 | +2 | Thêm so sánh hai phiên bản và quay về bản cũ bằng một phiên bản mới (ADR-009). |
 | [#13] Đối soát, khoá ngày và CSV kế toán | 16 (FT-32, 33, 45) | 22 | +6 | Mở lại ngày cần hai người và sinh batch R2 (PRE4-06), phép đo 60 giây, thêm Shift_JIS (PREMISE P5-02). |
-| [#14] 完納奨励金: tiền thưởng trả đủ trong hạn | 18 (FT-36 … 38, 56) | 26,5 | +8,5 | LAB-1 đã báo trước +5 MD nếu tỷ lệ có nhiều bậc (Q-03). Thêm chặn chốt kỳ trước hạn trả (PREMISE P5-01), bảng tính đối chiếu và bộ test riêng. |
+| [#14] 完納奨励金: tiền thưởng trả đủ trong hạn | 18 (FT-36 … 38, 56) | 26,5 | +8,5 | LAB-1 đã báo trước +5 MD nếu tỷ lệ có nhiều bậc (Q-03). Thêm chặn chốt kỳ trước hạn trả và sửa ngày trả sau khi chốt (PRE4-19), bảng tính đối chiếu và bộ test riêng. |
 | [#15] Thông báo, batch nền và giám sát | 16 (FT-39 … 41, 52) | 18 | +2 | Tách khung chạy batch dùng chung cho năm batch. |
 | [#16] Báo cáo, tranh chấp, tra cứu audit và dashboard | 32 (FT-34, 42 … 44, 47) | 20 | −12 | Mười hai báo cáo dùng chung một khung truy vấn và xuất CSV. Con số này kém chắc nhất vì chưa thấy mẫu báo cáo của khách (Q-16). |
 | [#17] Chuyển dữ liệu cũ | 16 (FT-54, 55) | 22,5 | +6,5 | Thêm kế hoạch chạy song song và chuyển đổi; LAB-1 để việc này ở P10. |
@@ -135,8 +145,11 @@ Hệ số giờ được chọn trước khi so với LAB-1, nên tổng gần n
 [#22]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/22
 [#33]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/33
 [#34]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/34
+[#39]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/39
+[#42]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/42
 [#43]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/43
 [#60]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/60
 [#125]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/125
 [#126]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/126
+[#127]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/127
 [#161]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/161

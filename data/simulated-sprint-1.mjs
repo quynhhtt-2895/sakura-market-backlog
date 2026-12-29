@@ -30,7 +30,7 @@ export const LOG = [
   ['2027-01-12', 'E02-04', 'Done'],
   ['2027-01-12', 'E04-01', 'Done'],
   ['2027-01-12', 'E03-01', 'In Progress'],
-  ['2027-01-12', 'E03-10', 'Done', 'Khách trả lời: chỉ người nội bộ đăng nhập, xác thực hai lớp bằng TOTP. Đúng với giả định PRE4-02, PRE4-03.'],
+  ['2027-01-12', 'E03-10', 'Done', 'Khách trả lời: chỉ người nội bộ đăng nhập, xác thực hai lớp bằng TOTP, khoá tạm theo cơ chế có sẵn, một người của 精算 mở ngày. Đúng với giả định PRE4-02, PRE4-03, PRE4-18, PRE4-22.'],
   ['2027-01-13', 'E07-12', 'Done', 'Khách trả lời: ba nghiệp vụ này không ghi trong hệ thống. Đúng với giả định PRE4-09, PRE4-15.'],
   ['2027-01-13', 'E14-04', 'In Progress'],
   ['2027-01-13', 'E14-04', 'Done'],
@@ -44,12 +44,12 @@ export const LOG = [
   ['2027-01-14', 'E01-04', 'In Progress'],
   ['2027-01-14', 'E14-05', 'In Progress'],
   ['2027-01-14', 'E07-09', 'In Progress'],
-  ['2027-01-14', 'E14-01', 'Blocked', 'Khách chốt 2 trong 4 điểm: kỳ tính theo tháng, hạn trả ngày 10 tháng sau. Hai điểm còn lại (tiền trước hay sau thuế, các bậc 交付率) chờ họp nội bộ của bộ phận 精算 ngày 20/01.'],
+  ['2027-01-14', 'E14-01', 'Blocked', 'Khách chốt 4 trong 6 điểm: kỳ tính theo tháng, hạn trả ngày 10 tháng sau, không chốt trước hạn trả, sai ngày trả thì bù ở kỳ sau. Hai điểm còn lại (tiền trước hay sau thuế, các bậc 交付率) chờ họp nội bộ của bộ phận 精算 ngày 20/01.'],
   ['2027-01-15', 'E14-02', 'Blocked', 'Khách hẹn trả lời cùng E14-01, sau cuộc họp ngày 20/01.'],
   ['2027-01-15', 'E14-05', 'Done'],
   ['2027-01-15', 'E01-04', 'Done'],
   ['2027-01-15', 'E03-04', 'In Review', 'TL-01 review chiều 15/01 và trả lại: lỗi chờ khoá quá 3 giây đang trả 400 thay vì 503. BE-02 cần khoảng 6 giờ để sửa.'],
-  ['2027-01-15', 'E02-05', 'In Progress', '29 trong 32 tình huống đã đạt trên CI. Ba tình huống còn lại lúc đạt lúc hỏng vì dùng chung dữ liệu mẫu, đang tách dữ liệu.'],
+  ['2027-01-15', 'E02-05', 'In Progress', '33 trong 36 tình huống đã đạt trên CI. Ba tình huống còn lại lúc đạt lúc hỏng vì dùng chung dữ liệu mẫu, đang tách dữ liệu.'],
   ['2027-01-15', 'E01-09', 'Blocked', 'AWS hỏi thêm cách xử lý thư bị trả lại. INF-01 trả lời ngày 18/01.'],
 ];
 
@@ -77,5 +77,5 @@ export const QUESTIONS_JA = {
   'E13-02': '締め済みの日を再度開くことの可否',
   'E10-01': '分割引渡しの回数上限、確認者、資格を失った買い手への引渡し',
   'E06-01': '目利きの等級区分と、市場で印刷する伝票の様式',
-  'E01-08': 'クラウドの契約者、保守可能な時間帯、メール送信用ドメイン、利用端末',
+  'E01-08': 'クラウドの契約者、保守可能な時間帯、メール送信用ドメイン、「重要」通知の種類と宛先、利用端末',
 };

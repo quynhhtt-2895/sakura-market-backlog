@@ -2,9 +2,9 @@
 // and why the bottom-up figure of LAB-5 differs. Read by estimate.md through update-docs.mjs.
 export const LAB1_BY_EPIC = [
   { epic: 'E01', md: 30, from: 'FT-53 + P6 hạ tầng', why: 'LAB-1 lấy một khoản cố định 25 MD cho cả dự án, gồm cả trông hạ tầng trong IT/ST và UAT. LAB-5 chỉ đếm phần dựng.' },
-  { epic: 'E02', md: 7, from: 'FT-46, 51', why: 'LAB-4 đưa quy tắc vào DB (ADR-001), nên thêm migration 36 bảng, trigger và 32 test. LAB-1 chỉ tính ghi audit và kiểm trùng.' },
+  { epic: 'E02', md: 7, from: 'FT-46, 51', why: 'LAB-4 đưa quy tắc vào DB (ADR-001), nên thêm migration 37 bảng, trigger và 36 test. LAB-1 chỉ tính ghi audit và kiểm trùng.' },
   { epic: 'E03', md: 27, from: 'FT-01 … 04, 26, 49', why: 'Cognito làm sẵn phần lớn đăng nhập và TOTP; phần cấu hình nằm ở E01.' },
-  { epic: 'E04', md: 4, from: 'FT-48', why: 'Thêm mở ngày bằng tay (PREMISE P5-03) và nạp danh mục, lịch từ CSV.' },
+  { epic: 'E04', md: 4, from: 'FT-48', why: 'Thêm mở ngày bằng tay (PRE4-18) và nạp danh mục, lịch từ CSV.' },
   { epic: 'E05', md: 23, from: 'FT-05, 06, 08 … 10', why: '許可 và 承認 đi hai thủ tục riêng (ADR-003). Thêm phần xuất, ẩn danh dữ liệu cá nhân (PREMISE P5-04).' },
   { epic: 'E06', md: 22, from: 'FT-11 … 15', why: 'Số lượng khả dụng (FT-13, 5 MD) làm trong hàm xác nhận giao dịch của E07. Có thêm in phiếu (PREMISE P5-05).' },
   { epic: 'E07', md: 28, from: 'FT-07, 16 … 20', why: 'Gần bằng nhau: nhận thêm FT-13, FT-22, FT-31 nhưng bớt được nhờ một hàm xác nhận dùng chung.' },
@@ -14,7 +14,7 @@ export const LAB1_BY_EPIC = [
   { epic: 'E11', md: 10, from: 'FT-50', why: 'LAB-1 mới tính một hàng đợi. LAB-4 thêm xử lý xung đột, đổi ca, hết phiên (ADR-007), nên có màn hình SYNC_QUEUE và bộ test mất mạng riêng.' },
   { epic: 'E12', md: 8, from: 'FT-35', why: 'Thêm so sánh hai phiên bản và quay về bản cũ bằng một phiên bản mới (ADR-009).' },
   { epic: 'E13', md: 16, from: 'FT-32, 33, 45', why: 'Mở lại ngày cần hai người và sinh batch R2 (PRE4-06), phép đo 60 giây, thêm Shift_JIS (PREMISE P5-02).' },
-  { epic: 'E14', md: 18, from: 'FT-36 … 38, 56', why: 'LAB-1 đã báo trước +5 MD nếu tỷ lệ có nhiều bậc (Q-03). Thêm chặn chốt kỳ trước hạn trả (PREMISE P5-01), bảng tính đối chiếu và bộ test riêng.' },
+  { epic: 'E14', md: 18, from: 'FT-36 … 38, 56', why: 'LAB-1 đã báo trước +5 MD nếu tỷ lệ có nhiều bậc (Q-03). Thêm chặn chốt kỳ trước hạn trả và sửa ngày trả sau khi chốt (PRE4-19), bảng tính đối chiếu và bộ test riêng.' },
   { epic: 'E15', md: 16, from: 'FT-39 … 41, 52', why: 'Tách khung chạy batch dùng chung cho năm batch.' },
   { epic: 'E16', md: 32, from: 'FT-34, 42 … 44, 47', why: 'Mười hai báo cáo dùng chung một khung truy vấn và xuất CSV. Con số này kém chắc nhất vì chưa thấy mẫu báo cáo của khách (Q-16).' },
   { epic: 'E17', md: 16, from: 'FT-54, 55', why: 'Thêm kế hoạch chạy song song và chuyển đổi; LAB-1 để việc này ở P10.' },

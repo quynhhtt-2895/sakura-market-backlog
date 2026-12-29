@@ -29,7 +29,7 @@ SWP là điểm khối lượng công việc. 1 SWP tương đương <!--=hours-
 | **Tổng Sprint 1** | **22** | **83** |  |
 <!-- /table -->
 
-Phần đã xong: hạ tầng staging; cơ sở dữ liệu 36 bảng, có chặn sửa giao dịch đã xác nhận; hàm xét tư cách theo ngày; khung màn hình; thiết kế màn hình đăng nhập và dữ liệu gốc; hai hàm đầu tiên của 完納奨励金. Phía chợ đã trả lời hai câu hỏi ([#163], [#164]), đúng với giả định của thiết kế.
+Phần đã xong: hạ tầng staging; cơ sở dữ liệu 37 bảng, có chặn sửa giao dịch đã xác nhận; hàm xét tư cách theo ngày; khung màn hình; thiết kế màn hình đăng nhập và dữ liệu gốc; hai hàm đầu tiên của 完納奨励金. Phía chợ đã trả lời hai câu hỏi ([#163], [#164]), đúng với giả định của thiết kế.
 
 ## Burndown
 
@@ -90,7 +90,7 @@ Thực tế lệch kế hoạch ở ba chỗ:
 | [#111] Có cho mở lại ngày đã khoá không | 21/01 | 28/01 | [#118] |
 | [#89] Số lần giao, người xác nhận, người mua mất tư cách | 21/01 | 28/01 | [#93] |
 | [#60] Thang hạng 目利き và mẫu phiếu in tại chợ | 22/01 | 29/01 | [#65] [#67] |
-| [#162] Tài khoản cloud, khung bảo trì, tên miền gửi email, thiết bị đang dùng | 22/01 | 29/01 | [#23] |
+| [#162] Tài khoản cloud, khung bảo trì, email và thông báo khẩn, thiết bị đang dùng | 22/01 | 29/01 | [#23] |
 <!-- /table -->
 
 ## Sprint 2 (18/01 – 29/01)

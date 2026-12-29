@@ -4,7 +4,7 @@ LAB-5 · Đề: **Product A** (chợ bán buôn thủy sản) · Mã học viên
 
 ## Tổng quan
 
-- **Nguồn:** chia từ bộ thiết kế LAB-4 bản 0.1.0 ngày 28/12/2026. Có thay đổi so với LAB-4: tám chỗ trong spec, năm giả định thêm, ghi ở [PREMISE.md](./PREMISE.md).
+- **Nguồn:** chia từ bộ thiết kế LAB-4 bản 0.2.0 ngày 29/12/2026. Có thay đổi so với LAB-4: năm chỗ trong spec, bốn giả định thêm, ghi ở [PREMISE.md](./PREMISE.md).
 - **Quy mô:** <!--=epics-->17<!--/=--> epic, <!--=leaves-->143<!--/=--> issue có điểm, <!--=swp-->681<!--/=--> SWP, <!--=hours-->2.043<!--/=--> giờ.
 - **Tiền thưởng trả đủ trong hạn (完納奨励金)** tách thành <!--=incentive-issues-->15<!--/=--> issue, mỗi biến của công thức một issue.
 - **Sprint giả lập đã chạy:** Sprint 1, 04/01/2027 – 15/01/2027. Báo cáo gửi khách có bản tiếng Việt và tiếng Nhật.
@@ -46,7 +46,7 @@ Toàn bộ tên người, ngày và tiến độ trong repo này là dữ liệu
 | ADR-010 · SAKURA_DESIGN mục 3, 8, 10 | [#1] — Hạ tầng và CI/CD trên AWS Tokyo |  |
 | SAKURA_DB · target-schema.sql · ADR-001 · ADR-004 | [#2] — Schema, trigger và khung test cơ sở dữ liệu | Quy tắc về tiền, số lượng, tư cách nằm trong cơ sở dữ liệu |
 | permission-matrix · common-spec · api-conventions · error-codes · SAKURA_DESIGN mục 7 | [#3] — Đăng nhập, phân quyền và khung ứng dụng | Viết thêm spec LOGIN, USER_ADMIN |
-| SAKURA_DB (items, market_calendar, business_days) · API-STL-06 | [#4] — Master, lịch chợ và ngày nghiệp vụ | Viết thêm spec MASTER. Thêm cách mở ngày bằng tay (PREMISE P5-03) |
+| SAKURA_DB (items, market_calendar, business_days) · DAY_LOCK 4.6 · API-STL-06, 08 | [#4] — Master, lịch chợ và ngày nghiệp vụ | Viết thêm spec MASTER. Mở ngày bằng tay chỉ cho ngày đầu tiên và khi thiếu lịch chợ |
 | PARTICIPANT_DETAIL · CREDENTIAL_DECIDE · ADR-003 · ADR-006 · state-transitions mục 1 | [#5] — Tư cách tham gia: 許可, 承認, 登録 | 許可 và 承認 là hai thủ tục khác nhau, không gộp |
 | LOT_INTAKE · LOT_DETAIL · LOT_RECEIVE · state-transitions mục 2 | [#6] — Tiếp nhận lô và ghi kết quả 目利き | Hạng 目利き do người quyết định, hệ thống không gợi ý |
 | AITAI_ENTRY · TRADE_DETAIL · TRADE_CONFIRM · ADR-002 | [#7] — Giao dịch 相対取引 (luồng chính, khoảng 90% giá trị) | Luồng chính. Phải chặn được hai người bán cùng một lô |

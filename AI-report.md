@@ -26,9 +26,9 @@ Prompt chính là nguyên văn đề LAB-5, không có prompt mẫu riêng. Các
 
 | Bước | Ai kiểm | Kết quả |
 | --- | --- | --- |
-| Backlog khớp LAB-4 | Script và AI đối chiếu | 29 tài liệu thiết kế, 43 API và 24 lỗi nặng của prototype đều có issue phụ trách |
+| Backlog khớp LAB-4 | Script và AI đối chiếu | 29 tài liệu thiết kế, 48 API và 24 lỗi nặng của prototype đều có issue phụ trách |
 | Số liệu giữa issue, Project và tài liệu | Script | Mọi bảng sinh từ cùng dữ liệu. Đọc lại Project để so từng giá trị |
-| Điểm SWP | **PL** | Đã xem năm issue mẫu ngày 29/12/2026, giữ nguyên cả năm điểm |
+| Điểm SWP | **PL** | Đã xem năm issue mẫu ngày 29/12/2026, giữ nguyên cả năm điểm. Việc này làm trước khi nội dung issue được sửa theo LAB-4 bản 0.2.0 |
 | Hệ số <!--=hours-per-swp-->3<!--/=--> giờ mỗi SWP | **PL** | Đồng ý, ngày 29/12/2026 |
 | Sáu hướng thiết kế ở PREMISE mục 3 | **PL** | Chốt cả sáu, ngày 29/12/2026 |
 | Mở công khai repo và Project | **PL** | Cho phép, sau khi AI rà lại tên người, email, khoá bí mật |
@@ -48,7 +48,8 @@ Prompt chính là nguyên văn đề LAB-5, không có prompt mẫu riêng. Các
 | [#42] đòi kiểm xác thực hai lớp trước khi có xác thực hai lớp ([#35]) | Dò thứ tự phụ thuộc | Chuyển tiêu chí sang đúng issue |
 | Sót bốn lỗi của prototype và bốn câu hỏi khách trong LAB-4 | Script đối chiếu độ phủ | Thêm [#162] – [#165] và bổ sung vào issue có sẵn |
 | LAB-4 ghi chênh lệch do làm tròn chỉ "vài yên", tính lại là 6.600 yên so với 13.200 | Tính lại ví dụ | Ghi ở [PREMISE.md](./PREMISE.md) |
-| LAB-4 cho chốt kỳ 完納奨励金 trước hạn trả tiền, có thể trả thưởng sai | Viết ca kiểm cho từng biến | PREMISE dòng P5-01 |
+| LAB-4 cho chốt kỳ 完納奨励金 trước hạn trả tiền, có thể trả thưởng sai | Viết ca kiểm cho từng biến | LAB-4 bản 0.2.0 đã chặn (`E-INC-06`), issue [#133] làm theo |
+| **Backlog cũ hơn thiết kế.** LAB-4 lên bản 0.2.0 sau khi đã chia task, nên một số tiêu chí nghiệm thu thành sai, ví dụ "kỳ đã chốt không sửa ngày trả được" | So từng spec với từng issue trước khi nộp | Sửa nội dung 52 issue. Một AI chấm riêng so bản cũ với bản mới: tổng SWP không đổi. Hai điểm lệch nhỏ ghi ở [estimate.md](./estimate.md), chờ PL chốt |
 | Hai hàm tính tiền thưởng chỉ 1 SWP ([#125], [#126]), nhìn qua thấy quá thấp | AI rà các điểm bất thường | Giữ nguyên, vì LAB-4 đã có hàm mẫu. Nêu rõ ở [estimate.md](./estimate.md) để PL xem |
 
 **Rút ra về độ tin cậy của báo cáo do AI tổng hợp:** số thì tin được nếu do script tính. Chữ thì không, vì AI có xu hướng viết trôi chảy và nhẹ hơn thực tế. Trước khi gửi khách, người gửi nên hỏi với từng câu tích cực: số nào chứng minh câu này?
@@ -75,6 +76,7 @@ Prompt chính là nguyên văn đề LAB-5, không có prompt mẫu riêng. Các
 
 - Đo giờ thật sau Sprint 1 và Sprint 2 rồi mới chỉnh hệ số.
 - Cho model khác chấm lại nhóm issue rủi ro cao. Skill có sẵn mức `high` cho việc này.
+- Chốt bản thiết kế rồi mới chia task. Thiết kế đổi sau đó thì chạy lại bước so spec với issue ngay, không để dồn tới lúc nộp.
 - Xếp lịch thử ngay khi có vài epic đầu, để lộ lỗi thứ tự sớm hơn.
 
 <!-- links -->
@@ -83,6 +85,7 @@ Prompt chính là nguyên văn đề LAB-5, không có prompt mẫu riêng. Các
 [#42]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/42
 [#125]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/125
 [#126]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/126
+[#133]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/133
 [#136]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/136
 [#162]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/162
 [#165]: https://github.com/quynhhtt-2895/sakura-market-backlog/issues/165
