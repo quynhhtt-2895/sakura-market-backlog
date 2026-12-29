@@ -32,7 +32,7 @@ Mức độ: rất dễ 1 – 2 SWP, dễ 3 – 5, vừa 6 – 12, khó 13 – 2
 | [#42] Ngày nghiệp vụ và mở ngày bằng tay | 5 | 6 | Thêm trường hợp hai người cùng bấm mở ngày và trường hợp thiếu lịch |
 | [#127] Ghi và sửa ngày thanh toán | 3 | 3 | Khó hơn một mức vì kỳ đã chốt vẫn sửa được, nhưng tra bảng vẫn ra 3 |
 
-Tổng không đổi. PL chưa chốt hai điểm đầu, nên kế hoạch vẫn dùng điểm cũ. Báo cáo HTML chụp lại lúc chấm, vì vậy vài tiêu đề trong đó là tiêu đề cũ.
+PL chốt giữ nguyên điểm đang dùng, ngày 29/12/2026. Hai đề xuất đầu bù nhau nên tổng không đổi. Với [#42], thiết kế LAB-4 đã có sẵn ràng buộc chặn mở hai ngày cùng lúc, là lý do chính để tăng điểm. Báo cáo HTML chụp lại lúc chấm, vì vậy vài tiêu đề trong đó là tiêu đề cũ.
 
 ## Cách quy ra giờ
 
