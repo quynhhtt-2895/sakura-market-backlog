@@ -1,0 +1,1443 @@
+{
+  "generatedAt": "2026-12-28T15:00:53Z",
+  "calibrationStatus": "accepted",
+  "representatives": [
+    "E06-01",
+    "E03-05",
+    "E17-06",
+    "E01-05",
+    "E05-01"
+  ],
+  "issues": {
+    "E01-01": {
+      "number": 18,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "high"
+    },
+    "E01-02": {
+      "number": 19,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "high"
+    },
+    "E01-03": {
+      "number": 20,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "high"
+    },
+    "E01-04": {
+      "number": 21,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "high"
+    },
+    "E01-05": {
+      "number": 22,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "high"
+    },
+    "E01-06": {
+      "number": 23,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "medium"
+    },
+    "E01-07": {
+      "number": 24,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "high"
+    },
+    "E02-01": {
+      "number": 25,
+      "scope": 5,
+      "complexity": 1,
+      "swp": 6,
+      "initialScope": 5,
+      "initialComplexity": 1,
+      "initialSwp": 6,
+      "confidence": "high"
+    },
+    "E02-02": {
+      "number": 26,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "high"
+    },
+    "E02-03": {
+      "number": 27,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E02-04": {
+      "number": 28,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "high"
+    },
+    "E02-05": {
+      "number": 29,
+      "scope": 5,
+      "complexity": 1,
+      "swp": 6,
+      "initialScope": 5,
+      "initialComplexity": 1,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E03-01": {
+      "number": 30,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "high"
+    },
+    "E03-02": {
+      "number": 31,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "high"
+    },
+    "E03-03": {
+      "number": 32,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "high"
+    },
+    "E03-04": {
+      "number": 33,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "high"
+    },
+    "E03-05": {
+      "number": 34,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E03-06": {
+      "number": 35,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "medium"
+    },
+    "E03-07": {
+      "number": 36,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "high"
+    },
+    "E03-08": {
+      "number": 37,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E03-09": {
+      "number": 38,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "high"
+    },
+    "E04-01": {
+      "number": 39,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "high"
+    },
+    "E04-02": {
+      "number": 40,
+      "scope": 5,
+      "complexity": 1,
+      "swp": 6,
+      "initialScope": 5,
+      "initialComplexity": 1,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E04-03": {
+      "number": 41,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E04-04": {
+      "number": 42,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E05-01": {
+      "number": 43,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "low"
+    },
+    "E05-02": {
+      "number": 44,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E05-03": {
+      "number": 45,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E05-04": {
+      "number": 46,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E05-06": {
+      "number": 48,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E05-07": {
+      "number": 49,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "medium"
+    },
+    "E05-09": {
+      "number": 51,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E05-10": {
+      "number": 52,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E05-11": {
+      "number": 53,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E05-12": {
+      "number": 54,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E05-13": {
+      "number": 55,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E05-14": {
+      "number": 56,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E05-15": {
+      "number": 57,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E05-16": {
+      "number": 58,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E05-17": {
+      "number": 59,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E06-01": {
+      "number": 60,
+      "scope": 1,
+      "complexity": 0,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 0,
+      "initialSwp": 1,
+      "confidence": "low"
+    },
+    "E06-02": {
+      "number": 61,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E06-03": {
+      "number": 62,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E06-04": {
+      "number": 63,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E06-05": {
+      "number": 64,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E06-06": {
+      "number": 65,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E06-07": {
+      "number": 66,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E06-08": {
+      "number": 67,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E07-02": {
+      "number": 69,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E07-03": {
+      "number": 70,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E07-04": {
+      "number": 71,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E07-05": {
+      "number": 72,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E07-06": {
+      "number": 73,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E07-07": {
+      "number": 74,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E07-08": {
+      "number": 75,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "medium"
+    },
+    "E07-09": {
+      "number": 76,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E07-10": {
+      "number": 77,
+      "scope": 5,
+      "complexity": 1,
+      "swp": 6,
+      "initialScope": 5,
+      "initialComplexity": 1,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E07-11": {
+      "number": 78,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E08-01": {
+      "number": 79,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E08-02": {
+      "number": 80,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E09-01": {
+      "number": 81,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "low"
+    },
+    "E09-02": {
+      "number": 82,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E09-04": {
+      "number": 84,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E09-05": {
+      "number": 85,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E09-06": {
+      "number": 86,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E09-07": {
+      "number": 87,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E09-08": {
+      "number": 88,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "medium"
+    },
+    "E10-01": {
+      "number": 89,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "low"
+    },
+    "E10-03": {
+      "number": 91,
+      "scope": 2,
+      "complexity": 3,
+      "swp": 4,
+      "initialScope": 2,
+      "initialComplexity": 3,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E10-04": {
+      "number": 92,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E10-05": {
+      "number": 93,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E10-06": {
+      "number": 94,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E10-07": {
+      "number": 95,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E10-08": {
+      "number": 96,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E11-01": {
+      "number": 97,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "low"
+    },
+    "E11-02": {
+      "number": 98,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E11-03": {
+      "number": 99,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E11-04": {
+      "number": 100,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E11-05": {
+      "number": 101,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E11-06": {
+      "number": 102,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E11-07": {
+      "number": 103,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E12-01": {
+      "number": 104,
+      "scope": 1,
+      "complexity": 0,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 0,
+      "initialSwp": 1,
+      "confidence": "high"
+    },
+    "E12-02": {
+      "number": 105,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E12-03": {
+      "number": 106,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E12-04": {
+      "number": 107,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E12-05": {
+      "number": 108,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E12-06": {
+      "number": 109,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E13-01": {
+      "number": 110,
+      "scope": 2,
+      "complexity": 0,
+      "swp": 2,
+      "initialScope": 2,
+      "initialComplexity": 0,
+      "initialSwp": 2,
+      "confidence": "medium"
+    },
+    "E13-02": {
+      "number": 111,
+      "scope": 1,
+      "complexity": 0,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 0,
+      "initialSwp": 1,
+      "confidence": "high"
+    },
+    "E13-03": {
+      "number": 112,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E13-05": {
+      "number": 114,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E13-06": {
+      "number": 115,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E13-07": {
+      "number": 116,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E13-08": {
+      "number": 117,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E13-09": {
+      "number": 118,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E13-10": {
+      "number": 119,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E13-11": {
+      "number": 120,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E13-12": {
+      "number": 121,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E14-01": {
+      "number": 122,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E14-02": {
+      "number": 123,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E14-04": {
+      "number": 125,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "high"
+    },
+    "E14-05": {
+      "number": 126,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "medium"
+    },
+    "E14-06": {
+      "number": 127,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E14-07": {
+      "number": 128,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E14-09": {
+      "number": 130,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E14-10": {
+      "number": 131,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E14-11": {
+      "number": 132,
+      "scope": 2,
+      "complexity": 3,
+      "swp": 4,
+      "initialScope": 2,
+      "initialComplexity": 3,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E14-12": {
+      "number": 133,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E14-13": {
+      "number": 134,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E14-14": {
+      "number": 135,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E14-15": {
+      "number": 136,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E15-01": {
+      "number": 137,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E15-02": {
+      "number": 138,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E15-03": {
+      "number": 139,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E15-04": {
+      "number": 140,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E15-05": {
+      "number": 141,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E15-06": {
+      "number": 142,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E15-07": {
+      "number": 143,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "medium"
+    },
+    "E16-01": {
+      "number": 144,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E16-02": {
+      "number": 145,
+      "scope": 5,
+      "complexity": 1,
+      "swp": 6,
+      "initialScope": 5,
+      "initialComplexity": 1,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E16-03": {
+      "number": 146,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E16-04": {
+      "number": 147,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E16-05": {
+      "number": 148,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E16-06": {
+      "number": 149,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E16-07": {
+      "number": 150,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E16-08": {
+      "number": 151,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E16-09": {
+      "number": 152,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E16-10": {
+      "number": 153,
+      "scope": 3,
+      "complexity": 1,
+      "swp": 4,
+      "initialScope": 3,
+      "initialComplexity": 1,
+      "initialSwp": 4,
+      "confidence": "medium"
+    },
+    "E16-11": {
+      "number": 154,
+      "scope": 3,
+      "complexity": 2,
+      "swp": 5,
+      "initialScope": 3,
+      "initialComplexity": 2,
+      "initialSwp": 5,
+      "confidence": "medium"
+    },
+    "E16-12": {
+      "number": 155,
+      "scope": 5,
+      "complexity": 1,
+      "swp": 6,
+      "initialScope": 5,
+      "initialComplexity": 1,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E17-01": {
+      "number": 156,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E17-02": {
+      "number": 157,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E17-03": {
+      "number": 158,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E17-04": {
+      "number": 159,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E17-05": {
+      "number": 160,
+      "scope": 2,
+      "complexity": 2,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 2,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E17-06": {
+      "number": 161,
+      "scope": 5,
+      "complexity": 3,
+      "swp": 10,
+      "initialScope": 5,
+      "initialComplexity": 3,
+      "initialSwp": 10,
+      "confidence": "medium"
+    },
+    "E01-08": {
+      "number": 162,
+      "scope": 1,
+      "complexity": 0,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 0,
+      "initialSwp": 1,
+      "confidence": "high"
+    },
+    "E03-10": {
+      "number": 163,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "medium"
+    },
+    "E07-12": {
+      "number": 164,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "high"
+    },
+    "E17-07": {
+      "number": 165,
+      "scope": 3,
+      "complexity": 3,
+      "swp": 6,
+      "initialScope": 3,
+      "initialComplexity": 3,
+      "initialSwp": 6,
+      "confidence": "medium"
+    },
+    "E01-09": {
+      "number": 166,
+      "scope": 1,
+      "complexity": 1,
+      "swp": 1,
+      "initialScope": 1,
+      "initialComplexity": 1,
+      "initialSwp": 1,
+      "confidence": "high"
+    },
+    "E14-16": {
+      "number": 167,
+      "scope": 2,
+      "complexity": 1,
+      "swp": 3,
+      "initialScope": 2,
+      "initialComplexity": 1,
+      "initialSwp": 3,
+      "confidence": "medium"
+    },
+    "E14-17": {
+      "number": 168,
+      "scope": 5,
+      "complexity": 2,
+      "swp": 8,
+      "initialScope": 5,
+      "initialComplexity": 2,
+      "initialSwp": 8,
+      "confidence": "medium"
+    }
+  }
+}

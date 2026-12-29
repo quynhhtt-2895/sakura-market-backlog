@@ -1,0 +1,1190 @@
+{
+  "sprints": [
+    {
+      "name": "Sprint 1",
+      "start": "2027-01-04",
+      "end": "2027-01-15"
+    },
+    {
+      "name": "Sprint 2",
+      "start": "2027-01-18",
+      "end": "2027-01-29"
+    },
+    {
+      "name": "Sprint 3",
+      "start": "2027-02-01",
+      "end": "2027-02-12"
+    },
+    {
+      "name": "Sprint 4",
+      "start": "2027-02-15",
+      "end": "2027-02-26"
+    },
+    {
+      "name": "Sprint 5",
+      "start": "2027-03-01",
+      "end": "2027-03-12"
+    },
+    {
+      "name": "Sprint 6",
+      "start": "2027-03-15",
+      "end": "2027-03-26"
+    },
+    {
+      "name": "Sprint 7",
+      "start": "2027-03-29",
+      "end": "2027-04-09"
+    },
+    {
+      "name": "Sprint 8",
+      "start": "2027-04-12",
+      "end": "2027-04-23"
+    }
+  ],
+  "issues": {
+    "E01-01": {
+      "sprint": "Sprint 1",
+      "assignee": "INF-01",
+      "hours": 24,
+      "start": "2027-01-04",
+      "end": "2027-01-07",
+      "done": "2027-01-07"
+    },
+    "E01-02": {
+      "sprint": "Sprint 1",
+      "assignee": "INF-01",
+      "hours": 15,
+      "start": "2027-01-11",
+      "end": "2027-01-13",
+      "done": "2027-01-13"
+    },
+    "E01-03": {
+      "sprint": "Sprint 1",
+      "assignee": "INF-01",
+      "hours": 9,
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "done": "2027-01-11"
+    },
+    "E01-04": {
+      "sprint": "Sprint 1",
+      "assignee": "INF-01",
+      "hours": 9,
+      "start": "2027-01-14",
+      "end": "2027-01-15",
+      "done": "2027-01-15"
+    },
+    "E01-05": {
+      "sprint": "Sprint 2",
+      "assignee": "INF-01",
+      "hours": 30,
+      "start": "2027-01-18",
+      "end": "2027-01-22",
+      "done": "2027-01-22"
+    },
+    "E01-06": {
+      "sprint": "Sprint 3",
+      "assignee": "INF-01",
+      "hours": 24,
+      "start": "2027-02-01",
+      "end": "2027-02-11",
+      "done": "2027-02-11"
+    },
+    "E01-07": {
+      "sprint": "Sprint 4",
+      "assignee": "INF-01",
+      "hours": 15,
+      "start": "2027-02-15",
+      "end": "2027-02-17",
+      "done": "2027-02-17"
+    },
+    "E01-08": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "done": "2027-01-29"
+    },
+    "E01-09": {
+      "sprint": "Sprint 1",
+      "assignee": "INF-01",
+      "hours": 3,
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "done": "2027-01-15"
+    },
+    "E02-01": {
+      "sprint": "Sprint 1",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-01-04",
+      "end": "2027-01-06",
+      "done": "2027-01-06"
+    },
+    "E02-02": {
+      "sprint": "Sprint 1",
+      "assignee": "BE-01",
+      "hours": 15,
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "done": "2027-01-11"
+    },
+    "E02-03": {
+      "sprint": "Sprint 1",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-01-07",
+      "end": "2027-01-08",
+      "done": "2027-01-08"
+    },
+    "E02-04": {
+      "sprint": "Sprint 1",
+      "assignee": "TL-01",
+      "hours": 18,
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "done": "2027-01-11"
+    },
+    "E02-05": {
+      "sprint": "Sprint 1",
+      "assignee": "QA-01",
+      "hours": 18,
+      "start": "2027-01-11",
+      "end": "2027-01-14",
+      "done": "2027-01-14"
+    },
+    "E03-01": {
+      "sprint": "Sprint 1",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-01-12",
+      "end": "2027-01-13",
+      "done": "2027-01-13"
+    },
+    "E03-02": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 15,
+      "start": "2027-01-27",
+      "end": "2027-01-29",
+      "done": "2027-01-29"
+    },
+    "E03-03": {
+      "sprint": "Sprint 1",
+      "assignee": "FE-01",
+      "hours": 24,
+      "start": "2027-01-04",
+      "end": "2027-01-07",
+      "done": "2027-01-07"
+    },
+    "E03-04": {
+      "sprint": "Sprint 1",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-01-12",
+      "end": "2027-01-14",
+      "done": "2027-01-14"
+    },
+    "E03-05": {
+      "sprint": "Sprint 2",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "done": "2027-01-20"
+    },
+    "E03-06": {
+      "sprint": "Sprint 2",
+      "assignee": "BE-02",
+      "hours": 24,
+      "start": "2027-01-20",
+      "end": "2027-01-26",
+      "done": "2027-01-26"
+    },
+    "E03-07": {
+      "sprint": "Sprint 4",
+      "assignee": "FS-01",
+      "hours": 24,
+      "start": "2027-02-15",
+      "end": "2027-02-18",
+      "done": "2027-02-18"
+    },
+    "E03-08": {
+      "sprint": "Sprint 5",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-03-09",
+      "end": "2027-03-11",
+      "done": "2027-03-11"
+    },
+    "E03-09": {
+      "sprint": "Sprint 2",
+      "assignee": "FS-01",
+      "hours": 15,
+      "start": "2027-01-20",
+      "end": "2027-01-22",
+      "done": "2027-01-22"
+    },
+    "E03-10": {
+      "sprint": "Sprint 1",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "done": "2027-01-12"
+    },
+    "E04-01": {
+      "sprint": "Sprint 1",
+      "assignee": "BR-01",
+      "hours": 15,
+      "start": "2027-01-08",
+      "end": "2027-01-12",
+      "done": "2027-01-12"
+    },
+    "E04-02": {
+      "sprint": "Sprint 2",
+      "assignee": "FE-01",
+      "hours": 18,
+      "start": "2027-01-20",
+      "end": "2027-01-25",
+      "done": "2027-01-25"
+    },
+    "E04-03": {
+      "sprint": "Sprint 2",
+      "assignee": "FS-01",
+      "hours": 15,
+      "start": "2027-01-22",
+      "end": "2027-01-26",
+      "done": "2027-01-26"
+    },
+    "E04-04": {
+      "sprint": "Sprint 2",
+      "assignee": "BE-01",
+      "hours": 15,
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "done": "2027-01-20"
+    },
+    "E05-01": {
+      "sprint": "Sprint 4",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-02-17",
+      "end": "2027-02-18",
+      "done": "2027-02-26"
+    },
+    "E05-02": {
+      "sprint": "Sprint 4",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-02-24",
+      "end": "2027-02-25",
+      "done": "2027-02-25"
+    },
+    "E05-03": {
+      "sprint": "Sprint 2",
+      "assignee": "FS-01",
+      "hours": 12,
+      "start": "2027-01-18",
+      "end": "2027-01-19",
+      "done": "2027-01-19"
+    },
+    "E05-04": {
+      "sprint": "Sprint 1",
+      "assignee": "BE-01",
+      "hours": 9,
+      "start": "2027-01-11",
+      "end": "2027-01-12",
+      "done": "2027-01-12"
+    },
+    "E05-06": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-02-24",
+      "end": "2027-02-26",
+      "done": "2027-02-26"
+    },
+    "E05-07": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-02",
+      "hours": 24,
+      "start": "2027-03-01",
+      "end": "2027-03-04",
+      "done": "2027-03-04"
+    },
+    "E05-09": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-03-05",
+      "end": "2027-03-08",
+      "done": "2027-03-08"
+    },
+    "E05-10": {
+      "sprint": "Sprint 7",
+      "assignee": "BE-01",
+      "hours": 15,
+      "start": "2027-04-07",
+      "end": "2027-04-09",
+      "done": "2027-04-09"
+    },
+    "E05-11": {
+      "sprint": "Sprint 8",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-04-12",
+      "end": "2027-04-14",
+      "done": "2027-04-14"
+    },
+    "E05-12": {
+      "sprint": "Sprint 6",
+      "assignee": "BE-01",
+      "hours": 15,
+      "start": "2027-03-23",
+      "end": "2027-03-25",
+      "done": "2027-03-25"
+    },
+    "E05-13": {
+      "sprint": "Sprint 7",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-03-29",
+      "end": "2027-03-31",
+      "done": "2027-03-31"
+    },
+    "E05-14": {
+      "sprint": "Sprint 8",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-04-12",
+      "end": "2027-04-13",
+      "done": "2027-04-13"
+    },
+    "E05-15": {
+      "sprint": "Sprint 7",
+      "assignee": "FS-01",
+      "hours": 12,
+      "start": "2027-04-05",
+      "end": "2027-04-06",
+      "done": "2027-04-06"
+    },
+    "E05-16": {
+      "sprint": "Sprint 4",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-02-22",
+      "end": "2027-02-23",
+      "done": "2027-03-02"
+    },
+    "E05-17": {
+      "sprint": "Sprint 8",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-04-15",
+      "end": "2027-04-21",
+      "done": "2027-04-21"
+    },
+    "E06-01": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "done": "2027-01-28"
+    },
+    "E06-02": {
+      "sprint": "Sprint 2",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-01-20",
+      "end": "2027-01-25",
+      "done": "2027-01-25"
+    },
+    "E06-03": {
+      "sprint": "Sprint 2",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-01-28",
+      "end": "2027-01-29",
+      "done": "2027-01-29"
+    },
+    "E06-04": {
+      "sprint": "Sprint 2",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-01-25",
+      "end": "2027-01-27",
+      "done": "2027-01-27"
+    },
+    "E06-05": {
+      "sprint": "Sprint 2",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-01-26",
+      "end": "2027-01-28",
+      "done": "2027-01-28"
+    },
+    "E06-06": {
+      "sprint": "Sprint 3",
+      "assignee": "FS-01",
+      "hours": 12,
+      "start": "2027-02-01",
+      "end": "2027-02-02",
+      "done": "2027-02-02"
+    },
+    "E06-07": {
+      "sprint": "Sprint 4",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-02-17",
+      "end": "2027-02-19",
+      "done": "2027-02-19"
+    },
+    "E06-08": {
+      "sprint": "Sprint 6",
+      "assignee": "FS-01",
+      "hours": 12,
+      "start": "2027-03-15",
+      "end": "2027-03-16",
+      "done": "2027-03-16"
+    },
+    "E07-02": {
+      "sprint": "Sprint 2",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "done": "2027-01-28"
+    },
+    "E07-03": {
+      "sprint": "Sprint 3",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-02-01",
+      "end": "2027-02-03",
+      "done": "2027-02-03"
+    },
+    "E07-04": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-02-16",
+      "end": "2027-02-18",
+      "done": "2027-02-18"
+    },
+    "E07-05": {
+      "sprint": "Sprint 4",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-02-22",
+      "end": "2027-02-24",
+      "done": "2027-02-24"
+    },
+    "E07-06": {
+      "sprint": "Sprint 4",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-02-24",
+      "end": "2027-02-26",
+      "done": "2027-02-26"
+    },
+    "E07-07": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-01",
+      "hours": 9,
+      "start": "2027-02-25",
+      "end": "2027-02-26",
+      "done": "2027-02-26"
+    },
+    "E07-08": {
+      "sprint": "Sprint 4",
+      "assignee": "FS-01",
+      "hours": 24,
+      "start": "2027-02-19",
+      "end": "2027-02-24",
+      "done": "2027-02-24"
+    },
+    "E07-09": {
+      "sprint": "Sprint 1",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-01-14",
+      "end": "2027-01-15",
+      "done": "2027-01-15"
+    },
+    "E07-10": {
+      "sprint": "Sprint 5",
+      "assignee": "FS-01",
+      "hours": 18,
+      "start": "2027-03-01",
+      "end": "2027-03-03",
+      "done": "2027-03-03"
+    },
+    "E07-11": {
+      "sprint": "Sprint 5",
+      "assignee": "QA-01",
+      "hours": 30,
+      "start": "2027-03-01",
+      "end": "2027-03-05",
+      "done": "2027-03-05"
+    },
+    "E07-12": {
+      "sprint": "Sprint 1",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "done": "2027-01-12"
+    },
+    "E08-01": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-02-22",
+      "end": "2027-02-23",
+      "done": "2027-02-23"
+    },
+    "E08-02": {
+      "sprint": "Sprint 5",
+      "assignee": "FE-01",
+      "hours": 9,
+      "start": "2027-03-03",
+      "end": "2027-03-04",
+      "done": "2027-03-04"
+    },
+    "E09-01": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "done": "2027-01-25"
+    },
+    "E09-02": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-01",
+      "hours": 15,
+      "start": "2027-02-15",
+      "end": "2027-02-17",
+      "done": "2027-02-17"
+    },
+    "E09-04": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-02-17",
+      "end": "2027-02-22",
+      "done": "2027-02-22"
+    },
+    "E09-05": {
+      "sprint": "Sprint 5",
+      "assignee": "FS-01",
+      "hours": 9,
+      "start": "2027-03-11",
+      "end": "2027-03-12",
+      "done": "2027-03-12"
+    },
+    "E09-06": {
+      "sprint": "Sprint 4",
+      "assignee": "FS-01",
+      "hours": 9,
+      "start": "2027-02-25",
+      "end": "2027-02-26",
+      "done": "2027-02-26"
+    },
+    "E09-07": {
+      "sprint": "Sprint 5",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-03-04",
+      "end": "2027-03-08",
+      "done": "2027-03-08"
+    },
+    "E09-08": {
+      "sprint": "Sprint 5",
+      "assignee": "QA-01",
+      "hours": 24,
+      "start": "2027-03-08",
+      "end": "2027-03-11",
+      "done": "2027-03-11"
+    },
+    "E10-01": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "done": "2027-01-28"
+    },
+    "E10-03": {
+      "sprint": "Sprint 3",
+      "assignee": "BE-01",
+      "hours": 12,
+      "start": "2027-02-11",
+      "end": "2027-02-12",
+      "done": "2027-02-12"
+    },
+    "E10-04": {
+      "sprint": "Sprint 8",
+      "assignee": "BE-02",
+      "hours": 18,
+      "start": "2027-04-14",
+      "end": "2027-04-20",
+      "done": "2027-04-20"
+    },
+    "E10-05": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-02-19",
+      "end": "2027-02-22",
+      "done": "2027-02-22"
+    },
+    "E10-06": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-02-15",
+      "end": "2027-02-16",
+      "done": "2027-02-16"
+    },
+    "E10-07": {
+      "sprint": "Sprint 5",
+      "assignee": "FS-01",
+      "hours": 15,
+      "start": "2027-03-04",
+      "end": "2027-03-08",
+      "done": "2027-03-08"
+    },
+    "E10-08": {
+      "sprint": "Sprint 8",
+      "assignee": "FS-01",
+      "hours": 9,
+      "start": "2027-04-20",
+      "end": "2027-04-21",
+      "done": "2027-04-21"
+    },
+    "E11-01": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "done": "2027-01-27"
+    },
+    "E11-02": {
+      "sprint": "Sprint 3",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-02-11",
+      "end": "2027-02-12",
+      "done": "2027-02-12"
+    },
+    "E11-03": {
+      "sprint": "Sprint 3",
+      "assignee": "FE-01",
+      "hours": 30,
+      "start": "2027-02-01",
+      "end": "2027-02-12",
+      "done": "2027-02-12"
+    },
+    "E11-04": {
+      "sprint": "Sprint 7",
+      "assignee": "FS-01",
+      "hours": 30,
+      "start": "2027-03-29",
+      "end": "2027-04-02",
+      "done": "2027-04-02"
+    },
+    "E11-05": {
+      "sprint": "Sprint 6",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-03-18",
+      "end": "2027-03-22",
+      "done": "2027-03-22"
+    },
+    "E11-06": {
+      "sprint": "Sprint 6",
+      "assignee": "FS-01",
+      "hours": 15,
+      "start": "2027-03-23",
+      "end": "2027-03-25",
+      "done": "2027-03-25"
+    },
+    "E11-07": {
+      "sprint": "Sprint 7",
+      "assignee": "QA-01",
+      "hours": 30,
+      "start": "2027-04-05",
+      "end": "2027-04-09",
+      "done": "2027-04-09"
+    },
+    "E12-01": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "done": "2027-01-25"
+    },
+    "E12-02": {
+      "sprint": "Sprint 3",
+      "assignee": "BE-02",
+      "hours": 12,
+      "start": "2027-02-01",
+      "end": "2027-02-02",
+      "done": "2027-02-02"
+    },
+    "E12-03": {
+      "sprint": "Sprint 3",
+      "assignee": "BE-02",
+      "hours": 18,
+      "start": "2027-02-03",
+      "end": "2027-02-12",
+      "done": "2027-02-12"
+    },
+    "E12-04": {
+      "sprint": "Sprint 7",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-04-07",
+      "end": "2027-04-08",
+      "done": "2027-04-08"
+    },
+    "E12-05": {
+      "sprint": "Sprint 3",
+      "assignee": "FS-01",
+      "hours": 12,
+      "start": "2027-02-03",
+      "end": "2027-02-11",
+      "done": "2027-02-11"
+    },
+    "E12-06": {
+      "sprint": "Sprint 8",
+      "assignee": "FS-01",
+      "hours": 9,
+      "start": "2027-04-19",
+      "end": "2027-04-20",
+      "done": "2027-04-20"
+    },
+    "E13-01": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 6,
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "done": "2027-01-26"
+    },
+    "E13-02": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 3,
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "done": "2027-01-27"
+    },
+    "E13-03": {
+      "sprint": "Sprint 4",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-02-22",
+      "end": "2027-02-25",
+      "done": "2027-02-25"
+    },
+    "E13-05": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-03-01",
+      "end": "2027-03-03",
+      "done": "2027-03-03"
+    },
+    "E13-06": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-03-04",
+      "end": "2027-03-08",
+      "done": "2027-03-08"
+    },
+    "E13-07": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-01",
+      "hours": 9,
+      "start": "2027-03-09",
+      "end": "2027-03-10",
+      "done": "2027-03-10"
+    },
+    "E13-08": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-01",
+      "hours": 9,
+      "start": "2027-03-10",
+      "end": "2027-03-11",
+      "done": "2027-03-11"
+    },
+    "E13-09": {
+      "sprint": "Sprint 6",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-03-15",
+      "end": "2027-03-17",
+      "done": "2027-03-17"
+    },
+    "E13-10": {
+      "sprint": "Sprint 5",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-03-01",
+      "end": "2027-03-02",
+      "done": "2027-03-02"
+    },
+    "E13-11": {
+      "sprint": "Sprint 6",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-03-19",
+      "end": "2027-03-23",
+      "done": "2027-03-23"
+    },
+    "E13-12": {
+      "sprint": "Sprint 6",
+      "assignee": "QA-01",
+      "hours": 15,
+      "start": "2027-03-15",
+      "end": "2027-03-17",
+      "done": "2027-03-17"
+    },
+    "E14-01": {
+      "sprint": "Sprint 1",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-01-05",
+      "end": "2027-01-06",
+      "done": "2027-01-14"
+    },
+    "E14-02": {
+      "sprint": "Sprint 1",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-01-06",
+      "end": "2027-01-07",
+      "done": "2027-01-15"
+    },
+    "E14-04": {
+      "sprint": "Sprint 1",
+      "assignee": "BE-02",
+      "hours": 3,
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "done": "2027-01-11"
+    },
+    "E14-05": {
+      "sprint": "Sprint 1",
+      "assignee": "BE-01",
+      "hours": 3,
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "done": "2027-01-13"
+    },
+    "E14-06": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-03-11",
+      "end": "2027-03-12",
+      "done": "2027-03-12"
+    },
+    "E14-07": {
+      "sprint": "Sprint 6",
+      "assignee": "BE-01",
+      "hours": 9,
+      "start": "2027-03-25",
+      "end": "2027-03-26",
+      "done": "2027-03-26"
+    },
+    "E14-09": {
+      "sprint": "Sprint 6",
+      "assignee": "FS-01",
+      "hours": 9,
+      "start": "2027-03-22",
+      "end": "2027-03-23",
+      "done": "2027-03-23"
+    },
+    "E14-10": {
+      "sprint": "Sprint 7",
+      "assignee": "BE-01",
+      "hours": 15,
+      "start": "2027-03-29",
+      "end": "2027-03-31",
+      "done": "2027-03-31"
+    },
+    "E14-11": {
+      "sprint": "Sprint 7",
+      "assignee": "BE-01",
+      "hours": 12,
+      "start": "2027-03-31",
+      "end": "2027-04-02",
+      "done": "2027-04-02"
+    },
+    "E14-12": {
+      "sprint": "Sprint 7",
+      "assignee": "BE-01",
+      "hours": 18,
+      "start": "2027-04-02",
+      "end": "2027-04-07",
+      "done": "2027-04-07"
+    },
+    "E14-13": {
+      "sprint": "Sprint 7",
+      "assignee": "FE-01",
+      "hours": 15,
+      "start": "2027-03-31",
+      "end": "2027-04-02",
+      "done": "2027-04-02"
+    },
+    "E14-14": {
+      "sprint": "Sprint 7",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-04-07",
+      "end": "2027-04-09",
+      "done": "2027-04-09"
+    },
+    "E14-15": {
+      "sprint": "Sprint 2",
+      "assignee": "QA-01",
+      "hours": 30,
+      "start": "2027-01-18",
+      "end": "2027-01-22",
+      "done": "2027-01-22"
+    },
+    "E14-16": {
+      "sprint": "Sprint 3",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-02-02",
+      "end": "2027-02-03",
+      "done": "2027-02-10"
+    },
+    "E14-17": {
+      "sprint": "Sprint 8",
+      "assignee": "QA-01",
+      "hours": 24,
+      "start": "2027-04-12",
+      "end": "2027-04-15",
+      "done": "2027-04-15"
+    },
+    "E15-01": {
+      "sprint": "Sprint 6",
+      "assignee": "FS-01",
+      "hours": 18,
+      "start": "2027-03-17",
+      "end": "2027-03-19",
+      "done": "2027-03-19"
+    },
+    "E15-02": {
+      "sprint": "Sprint 8",
+      "assignee": "BE-01",
+      "hours": 9,
+      "start": "2027-04-21",
+      "end": "2027-04-22",
+      "done": "2027-04-22"
+    },
+    "E15-03": {
+      "sprint": "Sprint 7",
+      "assignee": "BE-02",
+      "hours": 30,
+      "start": "2027-03-29",
+      "end": "2027-04-02",
+      "done": "2027-04-02"
+    },
+    "E15-04": {
+      "sprint": "Sprint 7",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-04-05",
+      "end": "2027-04-07",
+      "done": "2027-04-07"
+    },
+    "E15-05": {
+      "sprint": "Sprint 4",
+      "assignee": "BR-01",
+      "hours": 12,
+      "start": "2027-02-18",
+      "end": "2027-02-22",
+      "done": "2027-02-22"
+    },
+    "E15-06": {
+      "sprint": "Sprint 7",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-04-05",
+      "end": "2027-04-06",
+      "done": "2027-04-06"
+    },
+    "E15-07": {
+      "sprint": "Sprint 8",
+      "assignee": "FS-01",
+      "hours": 24,
+      "start": "2027-04-12",
+      "end": "2027-04-15",
+      "done": "2027-04-15"
+    },
+    "E16-01": {
+      "sprint": "Sprint 4",
+      "assignee": "BR-01",
+      "hours": 12,
+      "start": "2027-02-15",
+      "end": "2027-02-16",
+      "done": "2027-02-24"
+    },
+    "E16-02": {
+      "sprint": "Sprint 5",
+      "assignee": "BR-01",
+      "hours": 18,
+      "start": "2027-03-01",
+      "end": "2027-03-03",
+      "done": "2027-03-03"
+    },
+    "E16-03": {
+      "sprint": "Sprint 7",
+      "assignee": "FS-01",
+      "hours": 15,
+      "start": "2027-04-07",
+      "end": "2027-04-09",
+      "done": "2027-04-09"
+    },
+    "E16-04": {
+      "sprint": "Sprint 8",
+      "assignee": "BE-01",
+      "hours": 12,
+      "start": "2027-04-12",
+      "end": "2027-04-13",
+      "done": "2027-04-13"
+    },
+    "E16-05": {
+      "sprint": "Sprint 8",
+      "assignee": "BE-01",
+      "hours": 9,
+      "start": "2027-04-14",
+      "end": "2027-04-15",
+      "done": "2027-04-15"
+    },
+    "E16-06": {
+      "sprint": "Sprint 8",
+      "assignee": "BE-02",
+      "hours": 12,
+      "start": "2027-04-20",
+      "end": "2027-04-22",
+      "done": "2027-04-22"
+    },
+    "E16-07": {
+      "sprint": "Sprint 8",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-04-14",
+      "end": "2027-04-15",
+      "done": "2027-04-15"
+    },
+    "E16-08": {
+      "sprint": "Sprint 2",
+      "assignee": "BR-01",
+      "hours": 15,
+      "start": "2027-01-22",
+      "end": "2027-01-26",
+      "done": "2027-01-26"
+    },
+    "E16-09": {
+      "sprint": "Sprint 6",
+      "assignee": "BE-02",
+      "hours": 15,
+      "start": "2027-03-15",
+      "end": "2027-03-17",
+      "done": "2027-03-17"
+    },
+    "E16-10": {
+      "sprint": "Sprint 6",
+      "assignee": "FE-01",
+      "hours": 12,
+      "start": "2027-03-17",
+      "end": "2027-03-19",
+      "done": "2027-03-19"
+    },
+    "E16-11": {
+      "sprint": "Sprint 2",
+      "assignee": "FS-01",
+      "hours": 15,
+      "start": "2027-01-27",
+      "end": "2027-01-29",
+      "done": "2027-01-29"
+    },
+    "E16-12": {
+      "sprint": "Sprint 5",
+      "assignee": "FS-01",
+      "hours": 18,
+      "start": "2027-03-08",
+      "end": "2027-03-11",
+      "done": "2027-03-11"
+    },
+    "E17-01": {
+      "sprint": "Sprint 3",
+      "assignee": "BR-01",
+      "hours": 9,
+      "start": "2027-02-01",
+      "end": "2027-02-02",
+      "done": "2027-02-09"
+    },
+    "E17-02": {
+      "sprint": "Sprint 4",
+      "assignee": "TL-01",
+      "hours": 30,
+      "start": "2027-02-15",
+      "end": "2027-02-19",
+      "done": "2027-03-01"
+    },
+    "E17-03": {
+      "sprint": "Sprint 5",
+      "assignee": "BE-02",
+      "hours": 18,
+      "start": "2027-03-08",
+      "end": "2027-03-11",
+      "done": "2027-03-11"
+    },
+    "E17-04": {
+      "sprint": "Sprint 6",
+      "assignee": "BE-02",
+      "hours": 30,
+      "start": "2027-03-17",
+      "end": "2027-03-24",
+      "done": "2027-03-24"
+    },
+    "E17-05": {
+      "sprint": "Sprint 6",
+      "assignee": "BE-02",
+      "hours": 9,
+      "start": "2027-03-24",
+      "end": "2027-03-25",
+      "done": "2027-03-25"
+    },
+    "E17-06": {
+      "sprint": "Sprint 7",
+      "assignee": "TL-01",
+      "hours": 30,
+      "start": "2027-03-29",
+      "end": "2027-04-02",
+      "done": "2027-04-09"
+    },
+    "E17-07": {
+      "sprint": "Sprint 8",
+      "assignee": "TL-01",
+      "hours": 18,
+      "start": "2027-04-12",
+      "end": "2027-04-14",
+      "done": "2027-04-21"
+    }
+  }
+}

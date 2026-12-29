@@ -1,0 +1,934 @@
+{
+  "repo": "quynhhtt-2895/sakura-market-backlog",
+  "issues": {
+    "E01": {
+      "id": "I_kwDOWkzeZs8AAAABtOgDaA",
+      "number": 1
+    },
+    "E02": {
+      "id": "I_kwDOWkzeZs8AAAABtOgGKg",
+      "number": 2
+    },
+    "E03": {
+      "id": "I_kwDOWkzeZs8AAAABtOgIzg",
+      "number": 3
+    },
+    "E04": {
+      "id": "I_kwDOWkzeZs8AAAABtOgLWg",
+      "number": 4
+    },
+    "E05": {
+      "id": "I_kwDOWkzeZs8AAAABtOgN6w",
+      "number": 5
+    },
+    "E06": {
+      "id": "I_kwDOWkzeZs8AAAABtOgQkw",
+      "number": 6
+    },
+    "E07": {
+      "id": "I_kwDOWkzeZs8AAAABtOgTEg",
+      "number": 7
+    },
+    "E08": {
+      "id": "I_kwDOWkzeZs8AAAABtOgV4A",
+      "number": 8
+    },
+    "E09": {
+      "id": "I_kwDOWkzeZs8AAAABtOgYlg",
+      "number": 9
+    },
+    "E10": {
+      "id": "I_kwDOWkzeZs8AAAABtOgbKw",
+      "number": 10
+    },
+    "E11": {
+      "id": "I_kwDOWkzeZs8AAAABtOgdjg",
+      "number": 11
+    },
+    "E12": {
+      "id": "I_kwDOWkzeZs8AAAABtOggJA",
+      "number": 12
+    },
+    "E13": {
+      "id": "I_kwDOWkzeZs8AAAABtOgidA",
+      "number": 13
+    },
+    "E14": {
+      "id": "I_kwDOWkzeZs8AAAABtOgk6A",
+      "number": 14
+    },
+    "E15": {
+      "id": "I_kwDOWkzeZs8AAAABtOgnoA",
+      "number": 15
+    },
+    "E16": {
+      "id": "I_kwDOWkzeZs8AAAABtOgqUQ",
+      "number": 16
+    },
+    "E17": {
+      "id": "I_kwDOWkzeZs8AAAABtOgs1w",
+      "number": 17
+    },
+    "E01-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOgvcg",
+      "number": 18
+    },
+    "E01-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOgyZw",
+      "number": 19
+    },
+    "E01-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOg1eg",
+      "number": 20
+    },
+    "E01-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOg4TQ",
+      "number": 21
+    },
+    "E01-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOg7og",
+      "number": 22
+    },
+    "E01-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOg-lw",
+      "number": 23
+    },
+    "E01-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOhB8g",
+      "number": 24
+    },
+    "E02-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOhEwQ",
+      "number": 25
+    },
+    "E02-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOhH5w",
+      "number": 26
+    },
+    "E02-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOhKyw",
+      "number": 27
+    },
+    "E02-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOhNgA",
+      "number": 28
+    },
+    "E02-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOhQbg",
+      "number": 29
+    },
+    "E03-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOhTYA",
+      "number": 30
+    },
+    "E03-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOhWSA",
+      "number": 31
+    },
+    "E03-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOhZCQ",
+      "number": 32
+    },
+    "E03-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOhb9g",
+      "number": 33
+    },
+    "E03-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOhe2g",
+      "number": 34
+    },
+    "E03-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOhhvw",
+      "number": 35
+    },
+    "E03-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOhk0A",
+      "number": 36
+    },
+    "E03-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOhn3Q",
+      "number": 37
+    },
+    "E03-09": {
+      "id": "I_kwDOWkzeZs8AAAABtOhq_Q",
+      "number": 38
+    },
+    "E04-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOhuUQ",
+      "number": 39
+    },
+    "E04-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOhxpA",
+      "number": 40
+    },
+    "E04-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOh0UQ",
+      "number": 41
+    },
+    "E04-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOh3Qg",
+      "number": 42
+    },
+    "E05-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOh6Qw",
+      "number": 43
+    },
+    "E05-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOh9bw",
+      "number": 44
+    },
+    "E05-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOiAnw",
+      "number": 45
+    },
+    "E05-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOiDqw",
+      "number": 46
+    },
+    "E05-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOiGmg",
+      "number": 47
+    },
+    "E05-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOiJlA",
+      "number": 48
+    },
+    "E05-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOiMYQ",
+      "number": 49
+    },
+    "E05-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOiPRg",
+      "number": 50
+    },
+    "E05-09": {
+      "id": "I_kwDOWkzeZs8AAAABtOiSAQ",
+      "number": 51
+    },
+    "E05-10": {
+      "id": "I_kwDOWkzeZs8AAAABtOiU8A",
+      "number": 52
+    },
+    "E05-11": {
+      "id": "I_kwDOWkzeZs8AAAABtOiX2Q",
+      "number": 53
+    },
+    "E05-12": {
+      "id": "I_kwDOWkzeZs8AAAABtOiayA",
+      "number": 54
+    },
+    "E05-13": {
+      "id": "I_kwDOWkzeZs8AAAABtOieJg",
+      "number": 55
+    },
+    "E05-14": {
+      "id": "I_kwDOWkzeZs8AAAABtOig6Q",
+      "number": 56
+    },
+    "E05-15": {
+      "id": "I_kwDOWkzeZs8AAAABtOikAw",
+      "number": 57
+    },
+    "E05-16": {
+      "id": "I_kwDOWkzeZs8AAAABtOinHw",
+      "number": 58
+    },
+    "E05-17": {
+      "id": "I_kwDOWkzeZs8AAAABtOip-Q",
+      "number": 59
+    },
+    "E06-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOissw",
+      "number": 60
+    },
+    "E06-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOivTA",
+      "number": 61
+    },
+    "E06-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOiygw",
+      "number": 62
+    },
+    "E06-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOi1Xw",
+      "number": 63
+    },
+    "E06-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOi4Gg",
+      "number": 64
+    },
+    "E06-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOi7Dw",
+      "number": 65
+    },
+    "E06-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOi91A",
+      "number": 66
+    },
+    "E06-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOjAug",
+      "number": 67
+    },
+    "E07-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOjDZQ",
+      "number": 68
+    },
+    "E07-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOjGhg",
+      "number": 69
+    },
+    "E07-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOjJ0Q",
+      "number": 70
+    },
+    "E07-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOjMxw",
+      "number": 71
+    },
+    "E07-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOjPpQ",
+      "number": 72
+    },
+    "E07-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOjSmA",
+      "number": 73
+    },
+    "E07-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOjVWw",
+      "number": 74
+    },
+    "E07-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOjYHQ",
+      "number": 75
+    },
+    "E07-09": {
+      "id": "I_kwDOWkzeZs8AAAABtOja7Q",
+      "number": 76
+    },
+    "E07-10": {
+      "id": "I_kwDOWkzeZs8AAAABtOjd8g",
+      "number": 77
+    },
+    "E07-11": {
+      "id": "I_kwDOWkzeZs8AAAABtOjg8g",
+      "number": 78
+    },
+    "E08-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOjj_Q",
+      "number": 79
+    },
+    "E08-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOjmkQ",
+      "number": 80
+    },
+    "E09-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOjpfw",
+      "number": 81
+    },
+    "E09-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOjsTw",
+      "number": 82
+    },
+    "E09-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOju9w",
+      "number": 83
+    },
+    "E09-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOjxmg",
+      "number": 84
+    },
+    "E09-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOj0pw",
+      "number": 85
+    },
+    "E09-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOj4WQ",
+      "number": 86
+    },
+    "E09-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOj7rw",
+      "number": 87
+    },
+    "E09-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOj_MQ",
+      "number": 88
+    },
+    "E10-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOkCHA",
+      "number": 89
+    },
+    "E10-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOkFGA",
+      "number": 90
+    },
+    "E10-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOkIUQ",
+      "number": 91
+    },
+    "E10-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOkLeg",
+      "number": 92
+    },
+    "E10-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOkPIw",
+      "number": 93
+    },
+    "E10-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOkSAA",
+      "number": 94
+    },
+    "E10-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOkVIg",
+      "number": 95
+    },
+    "E10-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOkYIg",
+      "number": 96
+    },
+    "E11-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOkbnQ",
+      "number": 97
+    },
+    "E11-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOkfXg",
+      "number": 98
+    },
+    "E11-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOkjig",
+      "number": 99
+    },
+    "E11-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOknCw",
+      "number": 100
+    },
+    "E11-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOkqRQ",
+      "number": 101
+    },
+    "E11-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOktfA",
+      "number": 102
+    },
+    "E11-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOkwlQ",
+      "number": 103
+    },
+    "E12-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOkz5A",
+      "number": 104
+    },
+    "E12-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOk3Ow",
+      "number": 105
+    },
+    "E12-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOk6sA",
+      "number": 106
+    },
+    "E12-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOk93Q",
+      "number": 107
+    },
+    "E12-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOlA2w",
+      "number": 108
+    },
+    "E12-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOlEBQ",
+      "number": 109
+    },
+    "E13-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOlHcA",
+      "number": 110
+    },
+    "E13-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOlK8Q",
+      "number": 111
+    },
+    "E13-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOlNuw",
+      "number": 112
+    },
+    "E13-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOlQgg",
+      "number": 113
+    },
+    "E13-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOlTjQ",
+      "number": 114
+    },
+    "E13-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOlWRg",
+      "number": 115
+    },
+    "E13-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOlY-w",
+      "number": 116
+    },
+    "E13-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOlb5A",
+      "number": 117
+    },
+    "E13-09": {
+      "id": "I_kwDOWkzeZs8AAAABtOlfcg",
+      "number": 118
+    },
+    "E13-10": {
+      "id": "I_kwDOWkzeZs8AAAABtOlibg",
+      "number": 119
+    },
+    "E13-11": {
+      "id": "I_kwDOWkzeZs8AAAABtOllXw",
+      "number": 120
+    },
+    "E13-12": {
+      "id": "I_kwDOWkzeZs8AAAABtOloeA",
+      "number": 121
+    },
+    "E14-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOlrVQ",
+      "number": 122
+    },
+    "E14-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOluKg",
+      "number": 123
+    },
+    "E14-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOlxNA",
+      "number": 124
+    },
+    "E14-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOl0ZA",
+      "number": 125
+    },
+    "E14-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOl3UA",
+      "number": 126
+    },
+    "E14-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOl6Ww",
+      "number": 127
+    },
+    "E14-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOl9dA",
+      "number": 128
+    },
+    "E14-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOmAdQ",
+      "number": 129
+    },
+    "E14-09": {
+      "id": "I_kwDOWkzeZs8AAAABtOmDhg",
+      "number": 130
+    },
+    "E14-10": {
+      "id": "I_kwDOWkzeZs8AAAABtOmGaQ",
+      "number": 131
+    },
+    "E14-11": {
+      "id": "I_kwDOWkzeZs8AAAABtOmJiQ",
+      "number": 132
+    },
+    "E14-12": {
+      "id": "I_kwDOWkzeZs8AAAABtOmM7Q",
+      "number": 133
+    },
+    "E14-13": {
+      "id": "I_kwDOWkzeZs8AAAABtOmQBw",
+      "number": 134
+    },
+    "E14-14": {
+      "id": "I_kwDOWkzeZs8AAAABtOmTsQ",
+      "number": 135
+    },
+    "E14-15": {
+      "id": "I_kwDOWkzeZs8AAAABtOmXNQ",
+      "number": 136
+    },
+    "E15-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOmaUQ",
+      "number": 137
+    },
+    "E15-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOmdlw",
+      "number": 138
+    },
+    "E15-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOmg8Q",
+      "number": 139
+    },
+    "E15-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOmkTA",
+      "number": 140
+    },
+    "E15-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOmntw",
+      "number": 141
+    },
+    "E15-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOmq9A",
+      "number": 142
+    },
+    "E15-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOmuKA",
+      "number": 143
+    },
+    "E16-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOmxKQ",
+      "number": 144
+    },
+    "E16-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOm0VQ",
+      "number": 145
+    },
+    "E16-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOm3Yg",
+      "number": 146
+    },
+    "E16-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOm6ZQ",
+      "number": 147
+    },
+    "E16-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOm9hA",
+      "number": 148
+    },
+    "E16-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOnAxw",
+      "number": 149
+    },
+    "E16-07": {
+      "id": "I_kwDOWkzeZs8AAAABtOnDqQ",
+      "number": 150
+    },
+    "E16-08": {
+      "id": "I_kwDOWkzeZs8AAAABtOnG9A",
+      "number": 151
+    },
+    "E16-09": {
+      "id": "I_kwDOWkzeZs8AAAABtOnJ_g",
+      "number": 152
+    },
+    "E16-10": {
+      "id": "I_kwDOWkzeZs8AAAABtOnNTw",
+      "number": 153
+    },
+    "E16-11": {
+      "id": "I_kwDOWkzeZs8AAAABtOnQgA",
+      "number": 154
+    },
+    "E16-12": {
+      "id": "I_kwDOWkzeZs8AAAABtOnTkg",
+      "number": 155
+    },
+    "E17-01": {
+      "id": "I_kwDOWkzeZs8AAAABtOnWlA",
+      "number": 156
+    },
+    "E17-02": {
+      "id": "I_kwDOWkzeZs8AAAABtOnZgA",
+      "number": 157
+    },
+    "E17-03": {
+      "id": "I_kwDOWkzeZs8AAAABtOncgg",
+      "number": 158
+    },
+    "E17-04": {
+      "id": "I_kwDOWkzeZs8AAAABtOnfiA",
+      "number": 159
+    },
+    "E17-05": {
+      "id": "I_kwDOWkzeZs8AAAABtOni2A",
+      "number": 160
+    },
+    "E17-06": {
+      "id": "I_kwDOWkzeZs8AAAABtOnl2w",
+      "number": 161
+    },
+    "E01-08": {
+      "id": "I_kwDOWkzeZs8AAAABtPA1TQ",
+      "number": 162
+    },
+    "E03-10": {
+      "id": "I_kwDOWkzeZs8AAAABtPA4XA",
+      "number": 163
+    },
+    "E07-12": {
+      "id": "I_kwDOWkzeZs8AAAABtPA70A",
+      "number": 164
+    },
+    "E17-07": {
+      "id": "I_kwDOWkzeZs8AAAABtPA_Kw",
+      "number": 165
+    },
+    "E01-09": {
+      "id": "I_kwDOWkzeZs8AAAABtPXWJg",
+      "number": 166
+    },
+    "E14-16": {
+      "id": "I_kwDOWkzeZs8AAAABtPXZPA",
+      "number": 167
+    },
+    "E14-17": {
+      "id": "I_kwDOWkzeZs8AAAABtPXckA",
+      "number": 168
+    }
+  },
+  "dependencies": [
+    "E01-02<E01-01",
+    "E01-03<E01-01",
+    "E01-04<E01-01",
+    "E01-05<E01-01",
+    "E01-05<E01-02",
+    "E01-06<E01-02",
+    "E01-06<E01-03",
+    "E01-06<E01-04",
+    "E01-06<E01-05",
+    "E01-07<E01-06",
+    "E02-02<E02-01",
+    "E02-03<E02-01",
+    "E02-04<E02-01",
+    "E02-05<E02-02",
+    "E02-05<E02-03",
+    "E03-04<E02-04",
+    "E03-05<E03-01",
+    "E03-05<E03-03",
+    "E03-05<E03-04",
+    "E03-05<E01-03",
+    "E03-06<E03-05",
+    "E03-07<E03-02",
+    "E03-07<E03-05",
+    "E03-08<E03-07",
+    "E03-09<E01-04",
+    "E03-09<E03-04",
+    "E04-02<E04-01",
+    "E04-02<E03-05",
+    "E04-03<E04-01",
+    "E04-03<E03-05",
+    "E04-04<E03-04",
+    "E04-04<E02-03",
+    "E05-03<E03-04",
+    "E05-04<E02-02",
+    "E05-06<E05-03",
+    "E05-06<E02-03",
+    "E05-07<E05-06",
+    "E05-07<E03-06",
+    "E05-09<E05-07",
+    "E05-10<E05-09",
+    "E05-10<E05-04",
+    "E05-11<E05-09",
+    "E05-12<E05-07",
+    "E05-12<E05-04",
+    "E05-13<E05-03",
+    "E05-13<E05-12",
+    "E05-13<E03-03",
+    "E05-14<E05-13",
+    "E05-14<E05-10",
+    "E05-14<E03-09",
+    "E05-15<E05-02",
+    "E05-15<E05-13",
+    "E05-17<E05-16",
+    "E05-17<E05-13",
+    "E06-02<E04-04",
+    "E06-02<E05-04",
+    "E06-02<E03-04",
+    "E06-03<E06-02",
+    "E06-03<E04-02",
+    "E06-03<E03-03",
+    "E06-04<E06-02",
+    "E06-04<E03-03",
+    "E06-05<E06-02",
+    "E06-06<E06-05",
+    "E06-06<E06-04",
+    "E06-07<E06-06",
+    "E06-07<E09-02",
+    "E06-08<E06-06",
+    "E06-08<E07-08",
+    "E06-08<E10-07",
+    "E07-02<E04-04",
+    "E07-02<E02-04",
+    "E07-02<E06-02",
+    "E07-03<E07-02",
+    "E07-03<E05-04",
+    "E07-03<E06-05",
+    "E07-04<E07-03",
+    "E07-05<E07-04",
+    "E07-05<E05-03",
+    "E07-05<E06-04",
+    "E07-06<E07-05",
+    "E07-07<E07-03",
+    "E07-08<E07-04",
+    "E07-08<E03-03",
+    "E07-10<E07-09",
+    "E07-10<E07-08",
+    "E07-11<E07-04",
+    "E07-11<E07-07",
+    "E07-11<E02-05",
+    "E08-01<E07-03",
+    "E08-02<E08-01",
+    "E08-02<E07-06",
+    "E09-02<E07-03",
+    "E09-02<E03-09",
+    "E09-04<E09-02",
+    "E09-04<E03-06",
+    "E09-05<E09-04",
+    "E09-05<E06-05",
+    "E09-06<E09-02",
+    "E09-06<E07-08",
+    "E09-07<E09-04",
+    "E09-07<E09-06",
+    "E09-08<E09-04",
+    "E09-08<E13-05",
+    "E10-03<E07-03",
+    "E10-04<E10-03",
+    "E10-04<E09-02",
+    "E10-04<E10-05",
+    "E10-05<E10-03",
+    "E10-05<E05-04",
+    "E10-06<E10-03",
+    "E10-07<E10-06",
+    "E10-07<E07-10",
+    "E10-07<E03-09",
+    "E10-08<E10-07",
+    "E10-08<E10-04",
+    "E11-03<E06-03",
+    "E11-04<E11-03",
+    "E11-04<E10-07",
+    "E11-04<E11-05",
+    "E11-05<E06-02",
+    "E11-05<E10-05",
+    "E11-06<E11-02",
+    "E11-06<E11-05",
+    "E11-07<E11-04",
+    "E11-07<E11-06",
+    "E12-02<E02-03",
+    "E12-02<E03-06",
+    "E12-03<E12-02",
+    "E12-04<E12-03",
+    "E12-05<E12-02",
+    "E12-05<E03-03",
+    "E12-06<E12-05",
+    "E12-06<E12-04",
+    "E13-03<E10-06",
+    "E13-03<E09-04",
+    "E13-05<E13-03",
+    "E13-05<E03-06",
+    "E13-06<E13-05",
+    "E13-06<E12-03",
+    "E13-07<E13-06",
+    "E13-08<E13-07",
+    "E13-09<E13-07",
+    "E13-10<E13-03",
+    "E13-10<E07-08",
+    "E13-11<E13-10",
+    "E13-11<E13-08",
+    "E13-11<E13-09",
+    "E13-12<E13-07",
+    "E13-12<E01-05",
+    "E14-04<E02-02",
+    "E14-04<E02-03",
+    "E14-05<E14-04",
+    "E14-06<E14-05",
+    "E14-06<E13-06",
+    "E14-07<E14-06",
+    "E14-09<E14-06",
+    "E14-09<E13-09",
+    "E14-10<E14-09",
+    "E14-10<E14-05",
+    "E14-11<E14-10",
+    "E14-11<E09-04",
+    "E14-12<E14-11",
+    "E14-13<E14-07",
+    "E14-13<E03-03",
+    "E14-14<E14-12",
+    "E14-14<E14-13",
+    "E15-01<E01-05",
+    "E15-01<E02-04",
+    "E15-02<E15-01",
+    "E15-02<E05-04",
+    "E15-03<E15-01",
+    "E15-04<E15-03",
+    "E15-04<E10-06",
+    "E15-04<E03-09",
+    "E15-06<E15-05",
+    "E15-06<E15-03",
+    "E15-07<E15-05",
+    "E15-07<E15-04",
+    "E16-02<E16-01",
+    "E16-03<E16-02",
+    "E16-03<E03-04",
+    "E16-04<E16-03",
+    "E16-04<E13-06",
+    "E16-05<E16-03",
+    "E16-05<E16-09",
+    "E16-05<E09-05",
+    "E16-06<E16-03",
+    "E16-06<E14-12",
+    "E16-07<E16-04",
+    "E16-09<E16-08",
+    "E16-09<E13-06",
+    "E16-10<E16-09",
+    "E16-10<E13-10",
+    "E16-11<E16-08",
+    "E16-11<E03-05",
+    "E16-12<E16-08",
+    "E16-12<E10-07",
+    "E16-12<E13-10",
+    "E17-02<E17-01",
+    "E17-03<E17-02",
+    "E17-03<E05-09",
+    "E17-04<E17-03",
+    "E17-04<E13-06",
+    "E17-04<E16-09",
+    "E17-05<E17-04",
+    "E17-06<E17-05",
+    "E17-06<E01-06",
+    "E06-08<E06-01",
+    "E11-03<E11-01",
+    "E13-07<E13-01",
+    "E13-09<E13-02",
+    "E01-05<E02-05",
+    "E04-04<E04-01",
+    "E01-06<E01-08",
+    "E03-06<E03-10",
+    "E05-13<E05-01",
+    "E06-03<E11-01",
+    "E06-06<E06-01",
+    "E07-02<E07-12",
+    "E12-03<E12-01",
+    "E17-07<E17-06",
+    "E05-10<E05-01",
+    "E09-04<E09-01",
+    "E10-05<E10-01",
+    "E01-06<E01-09",
+    "E01-09<E01-01",
+    "E03-06<E04-04",
+    "E14-10<E14-16",
+    "E14-15<E14-01",
+    "E14-15<E14-02",
+    "E14-16<E14-15",
+    "E14-17<E14-12",
+    "E14-17<E14-16",
+    "E15-03<E01-09"
+  ],
+  "labels": [
+    "epic",
+    "type:feature",
+    "type:spec",
+    "type:clarify",
+    "type:test",
+    "type:infra",
+    "wait:khách",
+    "team:TL",
+    "team:BE",
+    "team:FE",
+    "team:INF",
+    "team:QA",
+    "team:BrSE",
+    "domain:完納奨励金",
+    "domain:許可-承認",
+    "domain:業務規程",
+    "domain:相対-せり",
+    "domain:目利き"
+  ]
+}
