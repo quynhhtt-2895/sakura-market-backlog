@@ -1,6 +1,6 @@
 # Backlog hệ thống hỗ trợ vận hành 桜水産市場
 
-LAB-5 · Đề: **Product A** (chợ bán buôn thủy sản) · Mã học viên: **[CHỜ ĐIỀN]**
+LAB-5 · Đề: **Product A** (chợ bán buôn thủy sản) · Mã học viên: **B122895**
 
 ## Tổng quan
 
