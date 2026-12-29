@@ -84,8 +84,8 @@ export const ROWS = [...epics, ...issues].map((item) => {
   return { key: item.id ?? item.epic, values: { ...valuesOfParent(item, children), ...epic } };
 });
 
-/** Issues that are Done in the simulated sprint are closed on GitHub, so the progress bar of their epic is right. */
-export const isDone = (key) => statusNow.get(key) === 'Done';
+/** Issues and groups that are Done in the simulated sprint are closed on GitHub, so the progress bar of their epic is right. */
+export const isDone = (key) => ROWS.find((row) => row.key === key).values[F.status] === 'Done';
 
 /** The comment that tells what happened to an issue in the simulated sprint; null when nothing did. */
 export function historyOf(key) {

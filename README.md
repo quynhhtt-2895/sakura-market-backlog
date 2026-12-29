@@ -14,7 +14,7 @@ LAB-5 · Đề: **Product A** (chợ bán buôn thủy sản) · Mã học viên
 | | |
 | --- | --- |
 | Repo | [quynhhtt-2895/sakura-market-backlog](https://github.com/quynhhtt-2895/sakura-market-backlog) |
-| Project | [CHỜ TẠO] |
+| Project | [Sakura Market — Backlog LAB-5 (Product A)](https://github.com/users/quynhhtt-2895/projects/1) |
 | Báo cáo HTML của skill chấm SWP | [swp-report/report.html](./swp-report/report.html) |
 
 [CHỜ KIỂM: mở thử bằng cửa sổ ẩn danh]

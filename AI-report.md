@@ -60,7 +60,7 @@ Prompt chính là nguyên văn đề LAB-5, không có prompt mẫu riêng. Các
 - **Một nguồn dữ liệu** cho issue, Project và báo cáo. Đổi quy tắc xếp lịch hay một điểm SWP thì chạy lại là mọi nơi đổi theo.
 - **Hỏi được "nếu trễ thì sao".** Mỗi rủi ro trong báo cáo có ngày trễ nhất chưa ảnh hưởng mốc nào, và mốc sẽ lùi tới đâu nếu quá ngày đó. Làm tay thì khó giữ đúng mỗi khi lịch đổi.
 - **AI chấm điểm không biết quá trình chia task**, nên phải dựa vào chữ trong issue. Issue viết mơ hồ lộ ra ngay ở bước này.
-- **Thử trước trên GitHub giả.** Script ghi Project chạy trọn hai lượt trên bản giả lập trong bộ nhớ trước khi đụng tới board thật.
+- **Thử trước trên GitHub giả.** Script ghi Project chạy trọn hai lượt trên bản giả lập trong bộ nhớ trước khi đụng tới board thật. Lên board thật vẫn gặp ba chỗ khác: GitHub tự thêm sub-issue, tự đóng issue Done, và tài liệu không nói rõ đường dẫn tạo view. Cả ba lộ ra nhờ bước đọc lại hoặc báo lỗi, đã sửa trong script.
 
 **Chưa tốt**
 

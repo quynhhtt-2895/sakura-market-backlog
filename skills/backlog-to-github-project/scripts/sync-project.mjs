@@ -10,6 +10,7 @@ import { checkDefinition, FIELDS, historyOf, isDone, projectInfo, ROWS, SIMULATE
 const STATE = 'github-ids.json';
 const PACE_MS = 1_100;
 const CALLS_PER_REQUEST = 20;
+const ADD_ROUNDS = 12;
 const VIEWS_API_VERSION = '2026-03-10';
 const FIELD_NAME = '{... on ProjectV2FieldCommon{name}}';
 
@@ -42,7 +43,7 @@ async function createProject(repo, state) {
 
 /** Everything about the Project except its items. */
 async function readProject({ id }) {
-  const { node, viewer } = await graphql(`query($id:ID!){viewer{databaseId} node(id:$id){... on ProjectV2{
+  const { node, viewer } = await graphql(`query($id:ID!){viewer{login} node(id:$id){... on ProjectV2{
     title shortDescription readme public
     fields(first:50){nodes{
       ... on ProjectV2FieldCommon{id databaseId name dataType}
@@ -52,7 +53,7 @@ async function readProject({ id }) {
       groupByFields(first:3){nodes${FIELD_NAME}} verticalGroupByFields(first:3){nodes${FIELD_NAME}}
       sortByFields(first:3){nodes{direction field${FIELD_NAME}}}}}
     statusUpdates(first:20){nodes{id status body startDate targetDate}}}}}`, { id });
-  return { ...node, userId: viewer.databaseId, fields: new Map(node.fields.nodes.map((f) => [f.name, f])) };
+  return { ...node, owner: viewer.login, fields: new Map(node.fields.nodes.map((f) => [f.name, f])) };
 }
 
 /** Items by issue number: { itemId, issueId, state, values }. */
@@ -90,6 +91,24 @@ async function syncFields({ id: projectId }, project) {
   }
 }
 
+/**
+ * Adds every issue that is not on the Project yet. GitHub adds the sub-issues of a new item by itself a moment later,
+ * so an add can fail with "already exists": the list is read again and the rest is added.
+ */
+async function addItems(state) {
+  for (let round = 1; round <= ADD_ROUNDS; round++) {
+    const present = await readItems(state.project);
+    const missing = ROWS.filter(({ key }) => !present.has(numberOf.get(key)));
+    console.log(`  còn ${missing.length} issue chưa có trên Project`);
+    if (!missing.length) return;
+    try {
+      await mutateAll('addProjectV2ItemById', 'AddProjectV2ItemByIdInput', missing.map(({ key }) => ({ projectId: state.project.id, contentId: state.issues[key].id })));
+    } catch (error) {
+      if (!/already exists/i.test(error.message)) throw error;
+    }
+  }
+}
+
 function inputValue(field, value) {
   if (field.options) return { singleSelectOptionId: field.options.find((o) => o.name === value).id };
   if (field.configuration) {
@@ -117,10 +136,12 @@ async function syncValues({ id: projectId }, project, items) {
   console.log(`  ghi ${toWrite.length} giá trị, xoá ${toClear.length}`);
 }
 
-const viewAsDefined = ({ name, layout, filter, columnsBy, groupBy, sortBy }) =>
-  ({ name, layout, filter, columnsBy: columnsBy ?? null, groupBy: groupBy ?? null, sortBy: sortBy ?? null });
-const viewOnGitHub = ({ name, layout, filter, verticalGroupByFields, groupByFields, sortByFields }) => viewAsDefined({
-  name, layout: layout.replace('_LAYOUT', '').toLowerCase(), filter,
+const viewAsDefined = ({ name, layout, filter, show, columnsBy, groupBy, sortBy }) => ({
+  name, layout, filter, columnsBy: columnsBy ?? null, groupBy: groupBy ?? null, sortBy: sortBy ?? null,
+  show: layout === 'roadmap' ? null : [...show].sort(), // GitHub decides what a roadmap shows
+});
+const viewOnGitHub = ({ name, layout, filter, fields, verticalGroupByFields, groupByFields, sortByFields }) => viewAsDefined({
+  name, layout: layout.replace('_LAYOUT', '').toLowerCase(), filter, show: fields.nodes.map((f) => f.name),
   columnsBy: verticalGroupByFields?.nodes[0]?.name, groupBy: groupByFields?.nodes[0]?.name, sortBy: sortByFields?.nodes[0]?.field.name,
 });
 const sameView = (defined, onGitHub) => same(viewAsDefined(defined), viewOnGitHub(onGitHub));
@@ -137,7 +158,7 @@ async function syncViews(state, project) {
       ...(groupBy && { group_by: [fieldId(groupBy)] }),
       ...(sortBy && { sort_by: [[fieldId(sortBy), 'asc']] }),
     };
-    const path = `/users/${project.userId}/projectsV2/${state.project.number}/views`;
+    const path = `users/${project.owner}/projectsV2/${state.project.number}/views`;
     const run = gh(['api', '-X', 'POST', path, '-H', `X-GitHub-Api-Version: ${VIEWS_API_VERSION}`, '--input', '-'], JSON.stringify(body));
     if (run.status !== 0) throw new Error(`View "${name}": ${run.stderr || run.stdout}`);
     await sleep(PACE_MS);
@@ -209,10 +230,7 @@ if (flag && !state.project) { console.error('Chưa có Project để so'); proce
 if (flag !== '--check') {
   if (!state.project) await createProject(repo, state);
   await syncFields(state.project, await readProject(state.project));
-  const present = await readItems(state.project);
-  const missing = ROWS.filter(({ key }) => !present.has(numberOf.get(key)));
-  await mutateAll('addProjectV2ItemById', 'AddProjectV2ItemByIdInput', missing.map(({ key }) => ({ projectId: state.project.id, contentId: state.issues[key].id })));
-  console.log(`  thêm ${missing.length} issue vào Project`);
+  await addItems(state);
   const [project, items] = [await readProject(state.project), await readItems(state.project)];
   await syncValues(state.project, project, items);
   await syncViews(state, project);
