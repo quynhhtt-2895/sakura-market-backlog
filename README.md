@@ -36,6 +36,7 @@ Toàn bộ tên người, ngày và tiến độ trong repo này là dữ liệu
 | [progress/](./progress/) | Biểu đồ burndown |
 | [skills/](./skills/) | Skill tự viết: đưa backlog lên GitHub, tính lịch, sinh số liệu báo cáo |
 | [data/](./data/) | Dữ liệu gốc: issue, điểm SWP, lịch, nhân sự và nhật ký sprint giả lập. Issue, Project và số trong các file `.md` đều sinh từ đây |
+| [.gitignore](./.gitignore) | Bỏ qua thư mục làm việc tạm của công cụ AI |
 
 ## Spec → epic
 
