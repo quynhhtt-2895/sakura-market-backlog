@@ -17,7 +17,7 @@ LAB-5 · Đề: **Product A** (chợ bán buôn thủy sản) · Mã học viên
 | Project | [Sakura Market — Backlog LAB-5 (Product A)](https://github.com/users/quynhhtt-2895/projects/1) |
 | Báo cáo HTML của skill chấm SWP | [swp-report/report.html](./swp-report/report.html) |
 
-[CHỜ KIỂM: mở thử bằng cửa sổ ẩn danh]
+Đã mở thử repo, Project, báo cáo và issue bằng trình duyệt không đăng nhập ngày 29/12/2026: đều xem được.
 
 Toàn bộ tên người, ngày và tiến độ trong repo này là dữ liệu giả lập.
 

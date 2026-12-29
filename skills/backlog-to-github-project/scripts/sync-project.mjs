@@ -138,7 +138,7 @@ async function syncValues({ id: projectId }, project, items) {
 
 const viewAsDefined = ({ name, layout, filter, show, columnsBy, groupBy, sortBy }) => ({
   name, layout, filter, columnsBy: columnsBy ?? null, groupBy: groupBy ?? null, sortBy: sortBy ?? null,
-  show: layout === 'roadmap' ? null : [...show].sort(), // GitHub decides what a roadmap shows
+  show: [...show].sort(),
 });
 const viewOnGitHub = ({ name, layout, filter, fields, verticalGroupByFields, groupByFields, sortByFields }) => viewAsDefined({
   name, layout: layout.replace('_LAYOUT', '').toLowerCase(), filter, show: fields.nodes.map((f) => f.name),
@@ -153,7 +153,7 @@ async function syncViews(state, project) {
   for (const { name, layout, filter, show, columnsBy, groupBy, sortBy } of missing) {
     const body = {
       name, layout, filter,
-      ...(show && { visible_fields: show.map(fieldId) }),
+      visible_fields: show.map(fieldId),
       ...(columnsBy && { vertical_group_by: [fieldId(columnsBy)] }),
       ...(groupBy && { group_by: [fieldId(groupBy)] }),
       ...(sortBy && { sort_by: [[fieldId(sortBy), 'asc']] }),

@@ -44,11 +44,12 @@ export const VIEWS = [
   { name: 'Theo epic', layout: 'table', filter: 'has:swp', groupBy: F.epic, sortBy: F.start, show: LIST },
   { name: 'Theo sprint', layout: 'table', filter: 'has:swp', groupBy: F.sprint, sortBy: F.start, show: ['Title', F.status, F.person, F.swp, F.hours, F.epic] },
   { name: 'Theo người', layout: 'table', filter: 'has:swp', groupBy: F.person, sortBy: F.start, show: ['Title', F.status, F.sprint, F.swp, F.hours, F.epic] },
-  { name: '完納奨励金', layout: 'table', filter: 'label:"domain:完納奨励金"', sortBy: F.start, show: [...LIST, 'Parent issue'] },
   { name: 'Chờ khách', layout: 'table', filter: 'label:"wait:khách"', sortBy: F.start, show: ['Title', F.status, F.sprint, F.start, F.end, F.person] },
   { name: 'Tổng theo epic', layout: 'table', filter: 'label:epic', show: ['Title', F.status, 'Sub-issues progress', F.childSwp, F.childHours, F.start, F.end] },
-  { name: 'Roadmap', layout: 'roadmap', filter: 'label:epic' },
+  // Without `has:swp` the epic is listed too, and GitHub folds the issues away below it.
+  { name: '完納奨励金', layout: 'table', filter: `has:swp epic:"${epicOption(epics.find((e) => e.constraint))}"`, sortBy: F.start, show: [...LIST, 'Parent issue'] },
 ];
+// No roadmap view: the API cannot choose its date fields, and without them it stays empty.
 
 const { issues: scores } = readData('swp-scores.json');
 const planned = plan(scores);
